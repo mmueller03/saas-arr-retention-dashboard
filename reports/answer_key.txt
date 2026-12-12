@@ -1,0 +1,102 @@
+ANSWER KEY (SQL in SQLite, from the course's Row ARR column)
+================================================================
+
+Data checks: contracts 8259, customers 1704, account_owners 25, first_start 2017-12-27, last_start 2024-08-24, last_end 2026-10-07, same_day_contracts 1, zero_booking_contracts 10, contracts_ending_after_jan_2024 505
+
+ARR bridge, January 1 to January 1
+year        beginning           new     expansion   contraction          churn         ending   gross     net
+2018         4,930.51  1,191,245.65          0.00          0.00      -4,930.51   1,191,245.65    0.0%    0.0%
+2019     1,191,245.65  1,851,653.95    145,761.43   -483,211.32    -596,265.88   2,109,183.82    9.4%   21.6%
+2020     2,109,183.82  6,109,233.10  1,584,634.69   -135,090.46  -1,323,569.51   8,344,391.64   30.8%  106.0%
+2021     8,344,391.64  2,127,904.75  3,676,210.54 -1,765,538.50    -947,204.42  11,435,764.01   67.5%  111.5%
+2022    11,435,764.01     12,234.29    641,237.43 -1,379,910.58  -6,464,584.17   4,244,740.98   31.4%   37.0%
+2023     4,244,740.98          0.00    217,911.49   -622,706.68  -1,742,335.39   2,097,610.39   44.3%   49.4%
+
+Customers with ARR on January 1: 2018 1, 2019 239, 2020 476, 2021 787, 2022 1,036, 2023 328, 2024 160
+
+Contracts started each year (first-time customers' contracts / existing customers' / first-time customers)
+  2017      2  (2 / 0 / 1 customers)
+  2018    597  (470 / 127 / 246 customers)
+  2019  1,088  (656 / 432 / 380 customers)
+  2020  2,356  (657 / 1,699 / 657 customers)
+  2021  3,578  (421 / 3,157 / 419 customers)
+  2022    491  (1 / 490 / 1 customers)
+  2023    138  (0 / 138 / 0 customers)
+  2024      9  (0 / 9 / 0 customers)
+
+January 1 ARR by product family
+  2018  Classic            $4,930.51
+  2019  Classic        $1,118,115.93
+  2019  Elite Plus        $73,129.73
+  2020  Classic        $1,298,663.98
+  2020  Elite Plus       $810,519.84
+  2021  Classic        $2,007,237.11
+  2021  Elite Plus     $6,337,154.53
+  2022  Classic        $3,425,128.11
+  2022  Elite Plus     $8,010,635.90
+  2023  Classic          $869,668.44
+  2023  Elite Plus     $3,375,072.54
+  2024  Classic          $438,302.26
+  2024  Elite Plus     $1,659,308.13
+
+January 1 ARR by region
+  2018  North America        $4,930.51
+  2019  Asia                $11,402.24
+  2019  Europe             $126,183.54
+  2019  Latin America       $47,888.27
+  2019  North America    $1,005,771.61
+  2020  Asia               $141,326.16
+  2020  Europe             $400,411.04
+  2020  Latin America      $106,193.33
+  2020  North America    $1,461,253.28
+  2021  Asia               $641,967.93
+  2021  Europe           $1,833,793.17
+  2021  Latin America      $550,379.47
+  2021  North America    $5,318,251.07
+  2022  Asia               $971,896.40
+  2022  Europe           $2,648,903.71
+  2022  Latin America      $804,971.03
+  2022  North America    $7,009,992.88
+  2023  Asia               $274,745.93
+  2023  Europe             $950,393.47
+  2023  Latin America      $336,729.28
+  2023  North America    $2,682,872.30
+  2024  Asia                $99,865.65
+  2024  Europe             $462,916.75
+  2024  Latin America      $140,197.26
+  2024  North America    $1,394,630.73
+
+Monthly ARR, first of the month (every January and the peak)
+  2018-01-01         $4,930.51  1 customers
+  2019-01-01     $1,191,245.65  239 customers
+  2020-01-01     $2,109,183.82  476 customers
+  2021-01-01     $8,344,391.64  787 customers
+  2021-11-01    $12,565,580.61  1,085 customers  <- peak
+  2022-01-01    $11,435,764.01  1,036 customers
+  2023-01-01     $4,244,740.98  328 customers
+  2024-01-01     $2,097,610.39  160 customers
+
+Findings
+  arr_jan_2022                         11,435,764.0102
+  arr_jan_2024                         2,097,610.3941
+  decline_jan_2022_to_jan_2024         0.8166
+  peak_month                           2021-11-01
+  peak_month_arr                       12,565,580.6051
+  decline_peak_month_to_jan_2024       0.8331
+  new_arr_2021                         2,127,904.7482
+  new_arr_2022                         12,234.2905
+  new_arr_2023                         0
+  churn_2022                           -6,464,584.1709
+  contraction_2022                     -1,379,910.5848
+  lost_2022_churn_plus_contraction     -7,844,494.7558
+  churn_2022_share_of_beginning        0.5653
+  contracts_2021                       3578
+  contracts_2022                       491
+  contracts_2023                       138
+  contract_drop_2021_to_2022           0.8628
+  first_time_customers_2020            657
+  first_time_customers_2021            419
+  first_time_customers_2022            1
+  first_time_customers_2023            0
+  customers_jan_2022                   1036
+  customers_jan_2024                   160

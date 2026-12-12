@@ -1,0 +1,55 @@
+RAW DATA PROFILE: subscription data with customer ARR.xlsx
+================================================================
+Sheets in the workbook: data, customer_arr
+Rows on the 'data' sheet: 8,259 (expected 8,259): matches
+Columns: Transaction ID, Customer Name, Start Date, End Date, Product Family, Location, Bookings, Account Owner, # of days, Row ARR
+
+Missing values per column
+  Transaction ID   0
+  Customer Name    0
+  Start Date       0
+  End Date         0
+  Product Family   0
+  Location         0
+  Bookings         0
+  Account Owner    0
+  # of days        0
+  Row ARR          0
+
+Types
+  rows where a date is not a real date: 0
+  rows where Bookings is not a number: 0
+
+Duplicates
+  repeated Transaction IDs: 0
+  rows identical in every column except Transaction ID: 4 (2 pairs)
+    Volkman-Sipes: 2018-09-10 to 2019-09-09, bookings 693, ARR 694.90
+    Shields-Keebler: 2019-09-23 to 2020-09-22, bookings 126, ARR 126.00
+
+Contract length (End Date minus Start Date, in days)
+  matches the '# of days' column on every row: True
+  negative: 0   zero (same-day): 1
+  under 32 days (monthly plans): 866
+  32 to 366 days: 6,502
+  over 366 days (multi-year): 890
+  most common: 364 (4,357), 365 (1,405), 30 (489), 29 (328), 1095 (204), 729 (158)
+
+Bookings
+  min 0   max 325,686   zero: 10   negative: 0
+
+Row ARR (the course's own column) against bookings x 365 / days
+  largest difference: 0.000000
+
+Dates
+  Start Date 2017-12-27 to 2024-08-24
+  End Date   2018-04-22 to 2026-10-07
+  contracts by start year: 2017 2, 2018 597, 2019 1,088, 2020 2,356, 2021 3,578, 2022 491, 2023 138, 2024 9
+
+Categories
+  Product Family: Elite Plus 4,944, Classic 3,315
+  Location: North America 4,249, Europe 2,037, Latin America 1,241, Asia 732
+  Account Owner: 25 names
+  Customer Name: 1,704 names; with spaces at either end: 0; extra names if case is ignored: 0
+  customers with more than one product family: 108
+  customers in more than one region: 65
+  customers with more than one account owner: 0

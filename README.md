@@ -1,109 +1,87 @@
-# SaaS ARR & Retention Dashboard
+# SaaS ARR and retention analysis: Python, SQL and Tableau
 
-A Tableau dashboard over seven years of subscription contracts for a health and
-wellness SaaS business, tracking annual recurring revenue, the ARR waterfall, and
-gross and net retention.
+By Michael Mueller. Optima Life Graduate Capstone (GB895, M.S. Business Analytics, University of Wisconsin-Madison).
 
-> **Status:** data and analysis complete and verified. The Tableau workbook is in
-> progress; this README will carry the Tableau Public link once it is published.
+**[View the presentation (slides with speaker notes)](https://mmueller03.github.io/saas-arr-retention-dashboard/)** ·
+**[Download the Tableau workbook (.twbx)](workbook/saas_arr_retention.twbx)**
 
----
+**Business question.** Annual recurring revenue (ARR) for a subscription software business fell hard after 2021. Did existing customers leave, or did new customers stop signing?
+
+**Data.** 8,259 subscription contracts from 1,704 customers, starting December 2017 to August 2024, for two of the company's five product families. Synthetic course data: the company and every name are made up.
+
+**Tools.** Python (openpyxl) to profile, clean and rebuild ARR. SQL (SQLite: CTEs, window functions, a recursive calendar) to rebuild every result a second way. Tableau Desktop for two dashboards (calculated fields, a FIXED level-of-detail expression).
 
 ## The finding
 
-ARR grew from under $5K to a peak of **$11.4M in January 2022**, then fell to
-**$2.1M by January 2024**, an 82% decline from peak.
+| | |
+|---|---|
+| ARR, Jan 1, 2022 to Jan 1, 2024 | **$11.4M to $2.1M, down 82%** (the monthly peak was $12.6M on Nov 1, 2021) |
+| New-customer ARR, 2021 to 2022 | **$2.13M to $12K** |
+| First-time customers, 2020 / 2021 / 2022 / 2023 | **657 / 419 / 1 / 0** |
+| ARR lost to churn in 2022 | **$6.46M of an $11.44M starting base** (57%) |
+| Net retention, 2020 / 2021 / 2022 | **106.0% / 111.5% / 37.0%** |
 
-The decline reads as a churn problem and it is not, or not only. It is an
-acquisition collapse:
+The decline started as an acquisition collapse: contracts started fell 86% in one year and first-time customers stopped. While new customers were arriving, upgrades from existing customers more than covered churn (net retention above 100%). Once they stopped, churn had nothing to offset it. Every product family and region fell by 79% to 90%, which points to something company-wide rather than one product or market.
 
-| Year | New contracts signed | New ARR | Gross retention |
-|---:|---:|---:|---:|
-| 2020 | 2,356 | $6.11M | 30.8% |
-| 2021 | 3,578 | $2.13M | 67.5% |
-| 2022 | 491 | $0.01M | 31.4% |
-| 2023 | 138 | $0.00M | 44.3% |
+## Project status
 
-New business essentially stopped after 2021. New contract starts fell 86% in a
-single year, and new ARR went from $2.13M to $12K. Churn then did the rest: 2022
-lost **$6.46M off an opening base of $11.44M**.
+| Phase | What it covers | Where | Status |
+|---|---|---|---|
+| 1. Project setup | Question, audience, scope, definitions | `docs/01_project_brief.md` | Done |
+| 2. Data setup | Source, fingerprints, limits | `docs/02_data_sources.md`, `data/raw/README.md` | Done |
+| 3. Data profiling | Measure the raw file before changing anything | `scripts/01_profile_raw_data.py`, `reports/raw_data_profile.txt` | Done |
+| 4. Data cleaning | Ten numbered decisions, each with a reason | `docs/04_data_cleaning_log.md`, `scripts/02_prep_arr_data.py` | Done |
+| 5. Data validation | SQL answer key; Python against SQL against the course's published table | `scripts/03_build_answer_key.py`, `scripts/04_validate_results.py`, `reports/validation_report.txt` | Done, 74 of 74 checks pass |
+| 6. Dashboard | Two Tableau dashboards, every number checked against the answer key | `scripts/05_build_tableau_workbook.py`, `workbook/saas_arr_retention.twbx`, `reports/screenshots/` | Done |
+| 7. Presentation | 13 slides with speaker notes | `scripts/06_build_slides.py`, `slides/`, `index.html` | Done |
 
-Net revenue retention tells the same story from the other side. It held above 100%
-in 2020 and 2021, meaning expansion within existing customers more than covered
-what churned. In 2022 it fell to 37%, and there was no new business coming in
-behind it to compensate.
+## Dashboards
 
-This lines up with the diagnosis in the
-[Optima Life capstone](https://github.com/mmueller03/optima-life-presentation):
-the growth problem was acquisition, not retention. This extract covers two of the
-five product families, so its retention rates run lower than the portfolio-level
-figures in that deck.
+![ARR Overview dashboard](reports/screenshots/arr_overview.png)
 
----
+![Why ARR Fell dashboard](reports/screenshots/why_arr_fell.png)
 
-## Reproducing the numbers
+The workbook can't run on GitHub. Download `workbook/saas_arr_retention.twbx` and open it in Tableau Desktop or the free Tableau Public app; the data is packed inside.
 
-`scripts/prep_arr_data.py` computes ARR per contract, snapshots each customer's ARR
-at January 1 of each year, and derives the waterfall from consecutive snapshots.
-
-It checks itself against the published summary table before writing anything:
-
-```bash
-python scripts/prep_arr_data.py --source "path/to/subscription data with customer ARR.xlsx"
-```
+## Folder layout
 
 ```
-Beginning ARR check (derived vs published)
-  2018  derived        4,930.5   published        4,930.5   diff  0.00%
-  2019  derived    1,191,245.7   published    1,191,245.7   diff  0.00%
-  2020  derived    2,109,183.9   published    2,109,183.8   diff  0.00%
-  2021  derived    8,344,391.8   published    8,344,391.6   diff  0.00%
-  2022  derived   11,435,763.9   published   11,435,764.0   diff  0.00%
-  2023  derived    4,244,741.0   published    4,244,741.0   diff  0.00%
-  2024  derived    2,097,610.4   published    2,097,610.4   diff  0.00%
-  worst difference: 0.00%
+README.md, requirements.txt
+docs/              brief, data sources, data dictionary, cleaning log, dashboard build guide
+scripts/           01 profile, 02 clean and rebuild ARR (Python), 03 SQL answer key, 04 validate,
+                   05 build the Tableau workbook, 06 build the slides; config.py holds paths and fingerprints
+data/raw/          the two course files (not in Git; see the README there)
+data/processed/    clean contracts, customer ARR by year, the ARR bridge, monthly ARR by segment
+data/answer_key/   the same results rebuilt in SQL, plus the course's published numbers
+reports/           profile, answer key, validation report, dashboard screenshots
+workbook/          the packaged Tableau workbook (.twbx)
+slides/, index.html  the presentation
 ```
 
-All seven years reproduce the published totals exactly, so the dashboard is built on
-checked numbers rather than a spreadsheet nobody re-derived. Requires `openpyxl`.
+## How to reproduce
 
-### A check worth mentioning
-
-A drop that steep is usually a truncated extract rather than a real decline, so that
-was tested before writing any of it up. The data is not truncated: contract end dates
-run through 2026 and start dates through August 2024. The collapse in new business is
-in the data, not an artifact of where the export stopped.
-
----
-
-## What's here
+1. Put the two course files in `data/raw/` (see `docs/02_data_sources.md`).
+2. `pip install -r requirements.txt`
+3. Run in order:
 
 ```
-data/
-  subscription_transactions.csv   8,259 contracts: customer, dates, product, region,
-                                  account owner, bookings, term length, computed ARR
-  customer_arr_by_year.csv        3,028 customer-year ARR snapshots at Jan 1
-  arr_waterfall_by_year.csv       6 years: beginning, new, expansion, contraction,
-                                  churn, ending ARR, plus gross and net retention
-  arr_waterfall_long.csv          the same waterfall in long format, ready to plot
-                                  in Tableau without an in-app pivot
-
-scripts/prep_arr_data.py          builds and verifies all three CSVs
-DASHBOARD_SPEC.md                 sheet-by-sheet Tableau build instructions
+python scripts/01_profile_raw_data.py
+python scripts/02_prep_arr_data.py
+python scripts/03_build_answer_key.py
+python scripts/04_validate_results.py
+python scripts/04_validate_results.py --self-test
+python scripts/05_build_tableau_workbook.py
+python scripts/06_build_slides.py
 ```
+
+The self-test changes one number by two cents and confirms the checks catch it.
 
 ## Definitions
 
-- **ARR** — contract bookings annualized over the term: `bookings x 365 / term_days`.
-  Zero-day terms are same-day cancellations and carry no recurring revenue.
-- **Snapshot** — a customer's ARR on a date is the sum of ARR across their contracts
-  active on that date.
-- **Gross retention** — `(beginning + contraction + churn) / beginning`. Cannot
-  exceed 100%.
-- **Net retention** — `(beginning + expansion + contraction + churn) / beginning`.
-  Above 100% means growth from existing customers alone.
+- **ARR**: contract bookings x 365 / contract length in days. A same-day contract carries no ARR.
+- **Snapshot**: a customer's ARR on a date is the sum over their contracts active that day.
+- **ARR bridge**: each customer's ARR on one January 1 against the next, split into new, expansion, contraction and churn.
+- **Gross retention**: (start + contraction + churn) / start. Cannot pass 100%.
+- **Net retention**: (start + expansion + contraction + churn) / start. Above 100% means existing customers grew.
 
-Data is synthetic coursework data from GB895 (M.S. Business Analytics, UW-Madison);
-customer and account owner names are generated, not real.
-
-**Michael Mueller** — [github.com/mmueller03](https://github.com/mmueller03)
+This extract covers two of five product families, so its retention runs lower than the company-wide figures in the capstone team deck. The churn prediction model from the same capstone is at [github.com/mmueller03/model_deploy_test](https://github.com/mmueller03/model_deploy_test).

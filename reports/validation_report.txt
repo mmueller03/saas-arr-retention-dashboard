@@ -1,0 +1,100 @@
+DATA VALIDATION REPORT
+================================================================
+74 of 74 checks passed
+
+1. ARR bridge: Python against SQL
+---------------------------------
+[PASS] same years  ([2018, 2019, 2020, 2021, 2022, 2023])
+[PASS] 2018 money columns within $0.01  (largest gap $0.0029)
+[PASS] 2018 retention rates within 0.0001  (largest gap 0.000000)
+[PASS] 2018 customer counts identical  (1->239 vs 1->239)
+[PASS] 2019 money columns within $0.01  (largest gap $0.0048)
+[PASS] 2019 retention rates within 0.0001  (largest gap 0.000025)
+[PASS] 2019 customer counts identical  (239->476 vs 239->476)
+[PASS] 2020 money columns within $0.01  (largest gap $0.0039)
+[PASS] 2020 retention rates within 0.0001  (largest gap 0.000027)
+[PASS] 2020 customer counts identical  (476->787 vs 476->787)
+[PASS] 2021 money columns within $0.01  (largest gap $0.0034)
+[PASS] 2021 retention rates within 0.0001  (largest gap 0.000037)
+[PASS] 2021 customer counts identical  (787->1036 vs 787->1036)
+[PASS] 2022 money columns within $0.01  (largest gap $0.0048)
+[PASS] 2022 retention rates within 0.0001  (largest gap 0.000038)
+[PASS] 2022 customer counts identical  (1036->328 vs 1036->328)
+[PASS] 2023 money columns within $0.01  (largest gap $0.0041)
+[PASS] 2023 retention rates within 0.0001  (largest gap 0.000033)
+[PASS] 2023 customer counts identical  (328->160 vs 328->160)
+
+2. ARR bridge: Python against the course's published table
+----------------------------------------------------------
+[PASS] 2018 matches published money columns within $0.01  (largest gap $0.0029)
+[PASS] 2018 matches published retention rates  (largest gap 0.000000)
+[PASS] 2019 matches published money columns within $0.01  (largest gap $0.0048)
+[PASS] 2019 matches published retention rates  (largest gap 0.000025)
+[PASS] 2020 matches published money columns within $0.01  (largest gap $0.0039)
+[PASS] 2020 matches published retention rates  (largest gap 0.000027)
+[PASS] 2021 matches published money columns within $0.01  (largest gap $0.0034)
+[PASS] 2021 matches published retention rates  (largest gap 0.000037)
+[PASS] 2022 matches published money columns within $0.01  (largest gap $0.0048)
+[PASS] 2022 matches published retention rates  (largest gap 0.000038)
+[PASS] 2023 matches published money columns within $0.01  (largest gap $0.0041)
+[PASS] 2023 matches published retention rates  (largest gap 0.000033)
+[PASS] January 2024 ARR matches published
+
+3. Rules on every year
+----------------------
+[PASS] 2018 bridge adds up (begin + moves = end)  (gap $0.0000)
+[PASS] 2018 signs right (gains >= 0, losses <= 0)
+[PASS] 2018 gross retention between 0 and 100%, net >= gross
+[PASS] 2018 ending ARR = 2019 beginning ARR
+[PASS] 2019 bridge adds up (begin + moves = end)  (gap $0.0100)
+[PASS] 2019 signs right (gains >= 0, losses <= 0)
+[PASS] 2019 gross retention between 0 and 100%, net >= gross
+[PASS] 2019 ending ARR = 2020 beginning ARR
+[PASS] 2020 bridge adds up (begin + moves = end)  (gap $-0.0000)
+[PASS] 2020 signs right (gains >= 0, losses <= 0)
+[PASS] 2020 gross retention between 0 and 100%, net >= gross
+[PASS] 2020 ending ARR = 2021 beginning ARR
+[PASS] 2021 bridge adds up (begin + moves = end)  (gap $0.0000)
+[PASS] 2021 signs right (gains >= 0, losses <= 0)
+[PASS] 2021 gross retention between 0 and 100%, net >= gross
+[PASS] 2021 ending ARR = 2022 beginning ARR
+[PASS] 2022 bridge adds up (begin + moves = end)  (gap $-0.0000)
+[PASS] 2022 signs right (gains >= 0, losses <= 0)
+[PASS] 2022 gross retention between 0 and 100%, net >= gross
+[PASS] 2022 ending ARR = 2023 beginning ARR
+[PASS] 2023 bridge adds up (begin + moves = end)  (gap $0.0100)
+[PASS] 2023 signs right (gains >= 0, losses <= 0)
+[PASS] 2023 gross retention between 0 and 100%, net >= gross
+
+4. Customer ARR on each January 1: Python against SQL, customer by customer
+---------------------------------------------------------------------------
+[PASS] same customer-year pairs  (3,027 vs 3,027)
+[PASS] every customer's ARR within $0.01  (largest gap $0.0050)
+
+5. Monthly ARR (trend line): Python against SQL and the course's quarterly totals
+---------------------------------------------------------------------------------
+[PASS] same months  (80 vs 80)
+[PASS] every month within $0.05 (segments rounded to the cent)  (largest gap $0.0211)
+[PASS] all 13 published quarterly totals matched  (largest gap $0.0081)
+[PASS] January months equal the bridge's beginning ARR  (largest gap $0.0100)
+
+6. January 1 ARR by product family and region: Python against SQL
+-----------------------------------------------------------------
+[PASS] product_family: same groups  (13 vs 13)
+[PASS] product_family: every group within $0.05  (largest gap $0.0130)
+[PASS] region: same groups  (25 vs 25)
+[PASS] region: every group within $0.05  (largest gap $0.0076)
+
+7. Contracts started each year, by customer type: Python against SQL
+--------------------------------------------------------------------
+[PASS] 8,259 contracts in the clean file  (8,259)
+[PASS] 2017 contracts and first-time customers identical  (2+0, 1 customers)
+[PASS] 2018 contracts and first-time customers identical  (470+127, 246 customers)
+[PASS] 2019 contracts and first-time customers identical  (656+432, 380 customers)
+[PASS] 2020 contracts and first-time customers identical  (657+1699, 657 customers)
+[PASS] 2021 contracts and first-time customers identical  (421+3157, 419 customers)
+[PASS] 2022 contracts and first-time customers identical  (1+490, 1 customers)
+[PASS] 2023 contracts and first-time customers identical  (0+138, 0 customers)
+[PASS] 2024 contracts and first-time customers identical  (0+9, 0 customers)
+
+ALL CHECKS PASSED

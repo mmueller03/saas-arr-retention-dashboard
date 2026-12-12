@@ -1,0 +1,617 @@
+month,year,month_num,product_family,region,arr
+2018-01-01,2018,1,Classic,North America,4930.51
+2018-02-01,2018,2,Classic,Europe,807.0
+2018-02-01,2018,2,Classic,North America,8339.38
+2018-02-01,2018,2,Elite Plus,Latin America,3.0
+2018-02-01,2018,2,Elite Plus,North America,1896.1
+2018-03-01,2018,3,Classic,Europe,3481.79
+2018-03-01,2018,3,Classic,Latin America,8286.27
+2018-03-01,2018,3,Classic,North America,21934.12
+2018-03-01,2018,3,Elite Plus,Latin America,78.21
+2018-03-01,2018,3,Elite Plus,North America,1896.1
+2018-04-01,2018,4,Classic,Asia,1884.16
+2018-04-01,2018,4,Classic,Europe,10319.45
+2018-04-01,2018,4,Classic,Latin America,12324.56
+2018-04-01,2018,4,Classic,North America,51393.27
+2018-04-01,2018,4,Elite Plus,Latin America,7805.93
+2018-04-01,2018,4,Elite Plus,North America,3005.13
+2018-05-01,2018,5,Classic,Asia,1884.16
+2018-05-01,2018,5,Classic,Europe,14223.14
+2018-05-01,2018,5,Classic,Latin America,12324.56
+2018-05-01,2018,5,Classic,North America,53874.28
+2018-05-01,2018,5,Elite Plus,Latin America,974.07
+2018-05-01,2018,5,Elite Plus,North America,3005.13
+2018-06-01,2018,6,Classic,Asia,1884.16
+2018-06-01,2018,6,Classic,Europe,19850.56
+2018-06-01,2018,6,Classic,Latin America,12459.93
+2018-06-01,2018,6,Classic,North America,142329.75
+2018-06-01,2018,6,Elite Plus,Latin America,1590.8
+2018-06-01,2018,6,Elite Plus,North America,6269.14
+2018-07-01,2018,7,Classic,Asia,1884.16
+2018-07-01,2018,7,Classic,Europe,43583.84
+2018-07-01,2018,7,Classic,Latin America,12987.38
+2018-07-01,2018,7,Classic,North America,199768.4
+2018-07-01,2018,7,Elite Plus,Latin America,4987.2
+2018-07-01,2018,7,Elite Plus,North America,24058.03
+2018-08-01,2018,8,Classic,Asia,1884.16
+2018-08-01,2018,8,Classic,Europe,59838.72
+2018-08-01,2018,8,Classic,Latin America,17034.47
+2018-08-01,2018,8,Classic,North America,218715.18
+2018-08-01,2018,8,Elite Plus,Asia,395.08
+2018-08-01,2018,8,Elite Plus,Latin America,4158.8
+2018-08-01,2018,8,Elite Plus,North America,24058.03
+2018-09-01,2018,9,Classic,Asia,1884.16
+2018-09-01,2018,9,Classic,Europe,63672.22
+2018-09-01,2018,9,Classic,Latin America,17218.97
+2018-09-01,2018,9,Classic,North America,242463.24
+2018-09-01,2018,9,Elite Plus,Asia,395.08
+2018-09-01,2018,9,Elite Plus,Europe,338.93
+2018-09-01,2018,9,Elite Plus,Latin America,19711.41
+2018-09-01,2018,9,Elite Plus,North America,24058.03
+2018-10-01,2018,10,Classic,Asia,3621.92
+2018-10-01,2018,10,Classic,Europe,77240.71
+2018-10-01,2018,10,Classic,Latin America,17218.97
+2018-10-01,2018,10,Classic,North America,427175.29
+2018-10-01,2018,10,Elite Plus,Asia,1784.89
+2018-10-01,2018,10,Elite Plus,Europe,430.18
+2018-10-01,2018,10,Elite Plus,Latin America,19831.74
+2018-10-01,2018,10,Elite Plus,North America,24058.03
+2018-11-01,2018,11,Classic,Asia,6525.88
+2018-11-01,2018,11,Classic,Europe,80408.75
+2018-11-01,2018,11,Classic,Latin America,19019.91
+2018-11-01,2018,11,Classic,North America,476686.34
+2018-11-01,2018,11,Elite Plus,Asia,3707.16
+2018-11-01,2018,11,Elite Plus,Europe,1224.35
+2018-11-01,2018,11,Elite Plus,Latin America,21311.79
+2018-11-01,2018,11,Elite Plus,North America,24510.27
+2018-12-01,2018,12,Classic,Asia,7050.32
+2018-12-01,2018,12,Classic,Europe,84932.15
+2018-12-01,2018,12,Classic,Latin America,22850.4
+2018-12-01,2018,12,Classic,North America,738406.76
+2018-12-01,2018,12,Elite Plus,Asia,3707.16
+2018-12-01,2018,12,Elite Plus,Europe,3972.88
+2018-12-01,2018,12,Elite Plus,Latin America,21535.99
+2018-12-01,2018,12,Elite Plus,North America,39449.73
+2019-01-01,2019,1,Classic,Asia,7695.08
+2019-01-01,2019,1,Classic,Europe,120848.7
+2019-01-01,2019,1,Classic,Latin America,24954.93
+2019-01-01,2019,1,Classic,North America,964617.21
+2019-01-01,2019,1,Elite Plus,Asia,3707.16
+2019-01-01,2019,1,Elite Plus,Europe,5334.84
+2019-01-01,2019,1,Elite Plus,Latin America,22933.34
+2019-01-01,2019,1,Elite Plus,North America,41154.4
+2019-02-01,2019,2,Classic,Asia,8150.33
+2019-02-01,2019,2,Classic,Europe,127164.3
+2019-02-01,2019,2,Classic,Latin America,24954.93
+2019-02-01,2019,2,Classic,North America,972655.68
+2019-02-01,2019,2,Elite Plus,Asia,3707.16
+2019-02-01,2019,2,Elite Plus,Europe,6103.08
+2019-02-01,2019,2,Elite Plus,Latin America,25176.66
+2019-02-01,2019,2,Elite Plus,North America,41780.21
+2019-03-01,2019,3,Classic,Asia,8150.33
+2019-03-01,2019,3,Classic,Europe,147922.27
+2019-03-01,2019,3,Classic,Latin America,16901.67
+2019-03-01,2019,3,Classic,North America,1048307.41
+2019-03-01,2019,3,Elite Plus,Asia,3707.16
+2019-03-01,2019,3,Elite Plus,Europe,6103.08
+2019-03-01,2019,3,Elite Plus,Latin America,33664.85
+2019-03-01,2019,3,Elite Plus,North America,48020.79
+2019-04-01,2019,4,Classic,Asia,43656.17
+2019-04-01,2019,4,Classic,Europe,153008.5
+2019-04-01,2019,4,Classic,Latin America,14747.93
+2019-04-01,2019,4,Classic,North America,1076952.05
+2019-04-01,2019,4,Elite Plus,Asia,3845.16
+2019-04-01,2019,4,Elite Plus,Europe,14256.08
+2019-04-01,2019,4,Elite Plus,Latin America,35448.8
+2019-04-01,2019,4,Elite Plus,North America,67639.27
+2019-05-01,2019,5,Classic,Asia,45888.17
+2019-05-01,2019,5,Classic,Europe,151863.81
+2019-05-01,2019,5,Classic,Latin America,15186.93
+2019-05-01,2019,5,Classic,North America,1111734.91
+2019-05-01,2019,5,Elite Plus,Asia,3845.16
+2019-05-01,2019,5,Elite Plus,Europe,14953.08
+2019-05-01,2019,5,Elite Plus,Latin America,38421.37
+2019-05-01,2019,5,Elite Plus,North America,69981.78
+2019-06-01,2019,6,Classic,Asia,45888.17
+2019-06-01,2019,6,Classic,Europe,157362.04
+2019-06-01,2019,6,Classic,Latin America,51847.87
+2019-06-01,2019,6,Classic,North America,1037205.13
+2019-06-01,2019,6,Elite Plus,Asia,4921.16
+2019-06-01,2019,6,Elite Plus,Europe,55018.4
+2019-06-01,2019,6,Elite Plus,Latin America,39957.37
+2019-06-01,2019,6,Elite Plus,North America,110406.69
+2019-07-01,2019,7,Classic,Asia,46377.17
+2019-07-01,2019,7,Classic,Europe,155341.03
+2019-07-01,2019,7,Classic,Latin America,54672.42
+2019-07-01,2019,7,Classic,North America,1005591.71
+2019-07-01,2019,7,Elite Plus,Asia,4921.16
+2019-07-01,2019,7,Elite Plus,Europe,59193.9
+2019-07-01,2019,7,Elite Plus,Latin America,39646.91
+2019-07-01,2019,7,Elite Plus,North America,86768.7
+2019-08-01,2019,8,Classic,Asia,46377.17
+2019-08-01,2019,8,Classic,Europe,140371.85
+2019-08-01,2019,8,Classic,Latin America,50740.33
+2019-08-01,2019,8,Classic,North America,1002832.76
+2019-08-01,2019,8,Elite Plus,Asia,4550.07
+2019-08-01,2019,8,Elite Plus,Europe,98130.96
+2019-08-01,2019,8,Elite Plus,Latin America,41640.91
+2019-08-01,2019,8,Elite Plus,North America,87981.78
+2019-09-01,2019,9,Classic,Asia,48151.17
+2019-09-01,2019,9,Classic,Europe,145601.96
+2019-09-01,2019,9,Classic,Latin America,54037.83
+2019-09-01,2019,9,Classic,North America,1016985.35
+2019-09-01,2019,9,Elite Plus,Asia,14677.07
+2019-09-01,2019,9,Elite Plus,Europe,98987.18
+2019-09-01,2019,9,Elite Plus,Latin America,32453.55
+2019-09-01,2019,9,Elite Plus,North America,94880.62
+2019-10-01,2019,10,Classic,Asia,51717.41
+2019-10-01,2019,10,Classic,Europe,159791.0
+2019-10-01,2019,10,Classic,Latin America,57587.83
+2019-10-01,2019,10,Classic,North America,1186519.35
+2019-10-01,2019,10,Elite Plus,Asia,16175.27
+2019-10-01,2019,10,Elite Plus,Europe,113098.68
+2019-10-01,2019,10,Elite Plus,Latin America,33282.22
+2019-10-01,2019,10,Elite Plus,North America,158934.86
+2019-11-01,2019,11,Classic,Asia,69912.95
+2019-11-01,2019,11,Classic,Europe,173677.89
+2019-11-01,2019,11,Classic,Latin America,64329.7
+2019-11-01,2019,11,Classic,North America,1169592.74
+2019-11-01,2019,11,Elite Plus,Asia,32257.0
+2019-11-01,2019,11,Elite Plus,Europe,129597.34
+2019-11-01,2019,11,Elite Plus,Latin America,35104.74
+2019-11-01,2019,11,Elite Plus,North America,270562.83
+2019-12-01,2019,12,Classic,Asia,80570.42
+2019-12-01,2019,12,Classic,Europe,207134.73
+2019-12-01,2019,12,Classic,Latin America,64811.75
+2019-12-01,2019,12,Classic,North America,951396.23
+2019-12-01,2019,12,Elite Plus,Asia,52774.0
+2019-12-01,2019,12,Elite Plus,Europe,184886.81
+2019-12-01,2019,12,Elite Plus,Latin America,35533.54
+2019-12-01,2019,12,Elite Plus,North America,352417.53
+2020-01-01,2020,1,Classic,Asia,83389.16
+2020-01-01,2020,1,Classic,Europe,180591.8
+2020-01-01,2020,1,Classic,Latin America,68671.86
+2020-01-01,2020,1,Classic,North America,966011.16
+2020-01-01,2020,1,Elite Plus,Asia,57937.0
+2020-01-01,2020,1,Elite Plus,Europe,219819.24
+2020-01-01,2020,1,Elite Plus,Latin America,37521.47
+2020-01-01,2020,1,Elite Plus,North America,495242.12
+2020-02-01,2020,2,Classic,Asia,85458.0
+2020-02-01,2020,2,Classic,Europe,202186.26
+2020-02-01,2020,2,Classic,Latin America,75298.01
+2020-02-01,2020,2,Classic,North America,1055982.73
+2020-02-01,2020,2,Elite Plus,Asia,84734.96
+2020-02-01,2020,2,Elite Plus,Europe,305038.94
+2020-02-01,2020,2,Elite Plus,Latin America,46452.71
+2020-02-01,2020,2,Elite Plus,North America,761149.84
+2020-03-01,2020,3,Classic,Asia,85882.16
+2020-03-01,2020,3,Classic,Europe,189835.52
+2020-03-01,2020,3,Classic,Latin America,89107.0
+2020-03-01,2020,3,Classic,North America,1009138.03
+2020-03-01,2020,3,Elite Plus,Asia,98476.14
+2020-03-01,2020,3,Elite Plus,Europe,422288.05
+2020-03-01,2020,3,Elite Plus,Latin America,44377.54
+2020-03-01,2020,3,Elite Plus,North America,1018739.84
+2020-04-01,2020,4,Classic,Asia,51192.53
+2020-04-01,2020,4,Classic,Europe,182478.04
+2020-04-01,2020,4,Classic,Latin America,105130.71
+2020-04-01,2020,4,Classic,North America,1109177.54
+2020-04-01,2020,4,Elite Plus,Asia,129981.84
+2020-04-01,2020,4,Elite Plus,Europe,491063.34
+2020-04-01,2020,4,Elite Plus,Latin America,47146.73
+2020-04-01,2020,4,Elite Plus,North America,1162244.89
+2020-05-01,2020,5,Classic,Asia,59329.46
+2020-05-01,2020,5,Classic,Europe,187439.55
+2020-05-01,2020,5,Classic,Latin America,122523.06
+2020-05-01,2020,5,Classic,North America,1107559.93
+2020-05-01,2020,5,Elite Plus,Asia,140433.44
+2020-05-01,2020,5,Elite Plus,Europe,559902.12
+2020-05-01,2020,5,Elite Plus,Latin America,82454.88
+2020-05-01,2020,5,Elite Plus,North America,1464401.68
+2020-06-01,2020,6,Classic,Asia,84127.73
+2020-06-01,2020,6,Classic,Europe,237368.27
+2020-06-01,2020,6,Classic,Latin America,94649.84
+2020-06-01,2020,6,Classic,North America,1207412.97
+2020-06-01,2020,6,Elite Plus,Asia,172609.54
+2020-06-01,2020,6,Elite Plus,Europe,584403.08
+2020-06-01,2020,6,Elite Plus,Latin America,105895.21
+2020-06-01,2020,6,Elite Plus,North America,1918829.2
+2020-07-01,2020,7,Classic,Asia,94022.18
+2020-07-01,2020,7,Classic,Europe,240146.47
+2020-07-01,2020,7,Classic,Latin America,126659.51
+2020-07-01,2020,7,Classic,North America,1125006.14
+2020-07-01,2020,7,Elite Plus,Asia,200676.23
+2020-07-01,2020,7,Elite Plus,Europe,658716.04
+2020-07-01,2020,7,Elite Plus,Latin America,108538.4
+2020-07-01,2020,7,Elite Plus,North America,2119527.89
+2020-08-01,2020,8,Classic,Asia,104229.24
+2020-08-01,2020,8,Classic,Europe,255429.12
+2020-08-01,2020,8,Classic,Latin America,202509.53
+2020-08-01,2020,8,Classic,North America,1198094.81
+2020-08-01,2020,8,Elite Plus,Asia,236427.94
+2020-08-01,2020,8,Elite Plus,Europe,723211.3
+2020-08-01,2020,8,Elite Plus,Latin America,108061.3
+2020-08-01,2020,8,Elite Plus,North America,2419418.13
+2020-09-01,2020,9,Classic,Asia,115716.26
+2020-09-01,2020,9,Classic,Europe,276790.56
+2020-09-01,2020,9,Classic,Latin America,254716.17
+2020-09-01,2020,9,Classic,North America,1251019.31
+2020-09-01,2020,9,Elite Plus,Asia,258870.08
+2020-09-01,2020,9,Elite Plus,Europe,901705.6
+2020-09-01,2020,9,Elite Plus,Latin America,106998.6
+2020-09-01,2020,9,Elite Plus,North America,2708445.12
+2020-10-01,2020,10,Classic,Asia,150384.21
+2020-10-01,2020,10,Classic,Europe,251500.79
+2020-10-01,2020,10,Classic,Latin America,267161.32
+2020-10-01,2020,10,Classic,North America,964536.39
+2020-10-01,2020,10,Elite Plus,Asia,321287.11
+2020-10-01,2020,10,Elite Plus,Europe,998335.55
+2020-10-01,2020,10,Elite Plus,Latin America,120235.8
+2020-10-01,2020,10,Elite Plus,North America,3044067.08
+2020-11-01,2020,11,Classic,Asia,170552.43
+2020-11-01,2020,11,Classic,Europe,384893.23
+2020-11-01,2020,11,Classic,Latin America,302801.81
+2020-11-01,2020,11,Classic,North America,1027786.89
+2020-11-01,2020,11,Elite Plus,Asia,383239.55
+2020-11-01,2020,11,Elite Plus,Europe,1110665.07
+2020-11-01,2020,11,Elite Plus,Latin America,123754.85
+2020-11-01,2020,11,Elite Plus,North America,3228666.38
+2020-12-01,2020,12,Classic,Asia,165781.95
+2020-12-01,2020,12,Classic,Europe,397165.0
+2020-12-01,2020,12,Classic,Latin America,344126.58
+2020-12-01,2020,12,Classic,North America,1062640.34
+2020-12-01,2020,12,Elite Plus,Asia,433386.04
+2020-12-01,2020,12,Elite Plus,Europe,1305069.46
+2020-12-01,2020,12,Elite Plus,Latin America,150044.77
+2020-12-01,2020,12,Elite Plus,North America,4001925.29
+2021-01-01,2021,1,Classic,Asia,183502.73
+2021-01-01,2021,1,Classic,Europe,439727.94
+2021-01-01,2021,1,Classic,Latin America,392028.49
+2021-01-01,2021,1,Classic,North America,991977.95
+2021-01-01,2021,1,Elite Plus,Asia,458465.21
+2021-01-01,2021,1,Elite Plus,Europe,1394065.23
+2021-01-01,2021,1,Elite Plus,Latin America,158350.98
+2021-01-01,2021,1,Elite Plus,North America,4326273.11
+2021-02-01,2021,2,Classic,Asia,190236.37
+2021-02-01,2021,2,Classic,Europe,497753.33
+2021-02-01,2021,2,Classic,Latin America,464594.24
+2021-02-01,2021,2,Classic,North America,1008648.27
+2021-02-01,2021,2,Elite Plus,Asia,501031.82
+2021-02-01,2021,2,Elite Plus,Europe,1438934.61
+2021-02-01,2021,2,Elite Plus,Latin America,179830.93
+2021-02-01,2021,2,Elite Plus,North America,4617537.2
+2021-03-01,2021,3,Classic,Asia,210374.62
+2021-03-01,2021,3,Classic,Europe,525230.22
+2021-03-01,2021,3,Classic,Latin America,454133.86
+2021-03-01,2021,3,Classic,North America,1174489.59
+2021-03-01,2021,3,Elite Plus,Asia,546931.75
+2021-03-01,2021,3,Elite Plus,Europe,1520470.02
+2021-03-01,2021,3,Elite Plus,Latin America,194173.99
+2021-03-01,2021,3,Elite Plus,North America,4711489.85
+2021-04-01,2021,4,Classic,Asia,225866.28
+2021-04-01,2021,4,Classic,Europe,545957.35
+2021-04-01,2021,4,Classic,Latin America,489947.17
+2021-04-01,2021,4,Classic,North America,1127981.06
+2021-04-01,2021,4,Elite Plus,Asia,562407.29
+2021-04-01,2021,4,Elite Plus,Europe,1554245.64
+2021-04-01,2021,4,Elite Plus,Latin America,198948.68
+2021-04-01,2021,4,Elite Plus,North America,5112888.62
+2021-05-01,2021,5,Classic,Asia,236367.0
+2021-05-01,2021,5,Classic,Europe,583325.23
+2021-05-01,2021,5,Classic,Latin America,590931.5
+2021-05-01,2021,5,Classic,North America,1194941.97
+2021-05-01,2021,5,Elite Plus,Asia,598919.95
+2021-05-01,2021,5,Elite Plus,Europe,1620939.45
+2021-05-01,2021,5,Elite Plus,Latin America,175680.0
+2021-05-01,2021,5,Elite Plus,North America,5373859.75
+2021-06-01,2021,6,Classic,Asia,229417.57
+2021-06-01,2021,6,Classic,Europe,674914.69
+2021-06-01,2021,6,Classic,Latin America,627929.07
+2021-06-01,2021,6,Classic,North America,1199855.01
+2021-06-01,2021,6,Elite Plus,Asia,635353.95
+2021-06-01,2021,6,Elite Plus,Europe,1762509.46
+2021-06-01,2021,6,Elite Plus,Latin America,154970.97
+2021-06-01,2021,6,Elite Plus,North America,5369739.44
+2021-07-01,2021,7,Classic,Asia,288221.6
+2021-07-01,2021,7,Classic,Europe,677303.73
+2021-07-01,2021,7,Classic,Latin America,720365.79
+2021-07-01,2021,7,Classic,North America,1287171.71
+2021-07-01,2021,7,Elite Plus,Asia,648968.34
+2021-07-01,2021,7,Elite Plus,Europe,1820066.46
+2021-07-01,2021,7,Elite Plus,Latin America,156983.28
+2021-07-01,2021,7,Elite Plus,North America,5648098.82
+2021-08-01,2021,8,Classic,Asia,331826.98
+2021-08-01,2021,8,Classic,Europe,928558.55
+2021-08-01,2021,8,Classic,Latin America,704659.39
+2021-08-01,2021,8,Classic,North America,1336268.37
+2021-08-01,2021,8,Elite Plus,Asia,674618.69
+2021-08-01,2021,8,Elite Plus,Europe,1875935.58
+2021-08-01,2021,8,Elite Plus,Latin America,160813.45
+2021-08-01,2021,8,Elite Plus,North America,5980681.45
+2021-09-01,2021,9,Classic,Asia,315384.62
+2021-09-01,2021,9,Classic,Europe,954481.9
+2021-09-01,2021,9,Classic,Latin America,651967.73
+2021-09-01,2021,9,Classic,North America,1575163.67
+2021-09-01,2021,9,Elite Plus,Asia,714761.11
+2021-09-01,2021,9,Elite Plus,Europe,1915963.62
+2021-09-01,2021,9,Elite Plus,Latin America,167245.11
+2021-09-01,2021,9,Elite Plus,North America,6188319.9
+2021-10-01,2021,10,Classic,Asia,350288.59
+2021-10-01,2021,10,Classic,Europe,937282.66
+2021-10-01,2021,10,Classic,Latin America,718252.25
+2021-10-01,2021,10,Classic,North America,1682309.6
+2021-10-01,2021,10,Elite Plus,Asia,714212.02
+2021-10-01,2021,10,Elite Plus,Europe,1921267.86
+2021-10-01,2021,10,Elite Plus,Latin America,169050.99
+2021-10-01,2021,10,Elite Plus,North America,6066508.91
+2021-11-01,2021,11,Classic,Asia,350419.84
+2021-11-01,2021,11,Classic,Europe,861952.17
+2021-11-01,2021,11,Classic,Latin America,658120.39
+2021-11-01,2021,11,Classic,North America,1840102.16
+2021-11-01,2021,11,Elite Plus,Asia,692684.19
+2021-11-01,2021,11,Elite Plus,Europe,1932965.34
+2021-11-01,2021,11,Elite Plus,Latin America,186636.82
+2021-11-01,2021,11,Elite Plus,North America,6042699.7
+2021-12-01,2021,12,Classic,Asia,342437.41
+2021-12-01,2021,12,Classic,Europe,804907.67
+2021-12-01,2021,12,Classic,Latin America,672235.98
+2021-12-01,2021,12,Classic,North America,1780529.19
+2021-12-01,2021,12,Elite Plus,Asia,659483.02
+2021-12-01,2021,12,Elite Plus,Europe,1839164.41
+2021-12-01,2021,12,Elite Plus,Latin America,189388.39
+2021-12-01,2021,12,Elite Plus,North America,5537410.33
+2022-01-01,2022,1,Classic,Asia,322444.95
+2022-01-01,2022,1,Classic,Europe,787918.87
+2022-01-01,2022,1,Classic,Latin America,617889.4
+2022-01-01,2022,1,Classic,North America,1696874.89
+2022-01-01,2022,1,Elite Plus,Asia,649451.44
+2022-01-01,2022,1,Elite Plus,Europe,1860984.84
+2022-01-01,2022,1,Elite Plus,Latin America,187081.63
+2022-01-01,2022,1,Elite Plus,North America,5313117.99
+2022-02-01,2022,2,Classic,Asia,310966.59
+2022-02-01,2022,2,Classic,Europe,713114.91
+2022-02-01,2022,2,Classic,Latin America,599074.27
+2022-02-01,2022,2,Classic,North America,1593867.77
+2022-02-01,2022,2,Elite Plus,Asia,629156.04
+2022-02-01,2022,2,Elite Plus,Europe,1827171.66
+2022-02-01,2022,2,Elite Plus,Latin America,202976.73
+2022-02-01,2022,2,Elite Plus,North America,4842406.99
+2022-03-01,2022,3,Classic,Asia,297530.95
+2022-03-01,2022,3,Classic,Europe,691993.6
+2022-03-01,2022,3,Classic,Latin America,567447.27
+2022-03-01,2022,3,Classic,North America,1468067.37
+2022-03-01,2022,3,Elite Plus,Asia,593707.22
+2022-03-01,2022,3,Elite Plus,Europe,1718210.0
+2022-03-01,2022,3,Elite Plus,Latin America,186600.34
+2022-03-01,2022,3,Elite Plus,North America,4777053.94
+2022-04-01,2022,4,Classic,Asia,289288.87
+2022-04-01,2022,4,Classic,Europe,664034.97
+2022-04-01,2022,4,Classic,Latin America,521837.32
+2022-04-01,2022,4,Classic,North America,1366881.98
+2022-04-01,2022,4,Elite Plus,Asia,543159.19
+2022-04-01,2022,4,Elite Plus,Europe,1667072.05
+2022-04-01,2022,4,Elite Plus,Latin America,183456.16
+2022-04-01,2022,4,Elite Plus,North America,4422665.37
+2022-05-01,2022,5,Classic,Asia,246485.8
+2022-05-01,2022,5,Classic,Europe,609160.46
+2022-05-01,2022,5,Classic,Latin America,471815.27
+2022-05-01,2022,5,Classic,North America,1252887.02
+2022-05-01,2022,5,Elite Plus,Asia,525186.91
+2022-05-01,2022,5,Elite Plus,Europe,1563039.88
+2022-05-01,2022,5,Elite Plus,Latin America,181354.11
+2022-05-01,2022,5,Elite Plus,North America,4159292.95
+2022-06-01,2022,6,Classic,Asia,228974.69
+2022-06-01,2022,6,Classic,Europe,523456.98
+2022-06-01,2022,6,Classic,Latin America,424161.2
+2022-06-01,2022,6,Classic,North America,1189268.19
+2022-06-01,2022,6,Elite Plus,Asia,484260.16
+2022-06-01,2022,6,Elite Plus,Europe,1384120.77
+2022-06-01,2022,6,Elite Plus,Latin America,152989.7
+2022-06-01,2022,6,Elite Plus,North America,4104376.47
+2022-07-01,2022,7,Classic,Asia,164100.19
+2022-07-01,2022,7,Classic,Europe,497244.42
+2022-07-01,2022,7,Classic,Latin America,393829.34
+2022-07-01,2022,7,Classic,North America,1113608.38
+2022-07-01,2022,7,Elite Plus,Asia,458600.41
+2022-07-01,2022,7,Elite Plus,Europe,1318357.2
+2022-07-01,2022,7,Elite Plus,Latin America,158337.54
+2022-07-01,2022,7,Elite Plus,North America,3872596.74
+2022-08-01,2022,8,Classic,Asia,116802.18
+2022-08-01,2022,8,Classic,Europe,283734.56
+2022-08-01,2022,8,Classic,Latin America,362917.29
+2022-08-01,2022,8,Classic,North America,982843.33
+2022-08-01,2022,8,Elite Plus,Asia,425342.08
+2022-08-01,2022,8,Elite Plus,Europe,1239385.55
+2022-08-01,2022,8,Elite Plus,Latin America,153505.52
+2022-08-01,2022,8,Elite Plus,North America,3445062.72
+2022-09-01,2022,9,Classic,Asia,114540.75
+2022-09-01,2022,9,Classic,Europe,224539.13
+2022-09-01,2022,9,Classic,Latin America,331687.8
+2022-09-01,2022,9,Classic,North America,687012.57
+2022-09-01,2022,9,Elite Plus,Asia,369145.33
+2022-09-01,2022,9,Elite Plus,Europe,1135230.28
+2022-09-01,2022,9,Elite Plus,Latin America,143627.92
+2022-09-01,2022,9,Elite Plus,North America,2972717.97
+2022-10-01,2022,10,Classic,Asia,48564.41
+2022-10-01,2022,10,Classic,Europe,186680.96
+2022-10-01,2022,10,Classic,Latin America,286104.36
+2022-10-01,2022,10,Classic,North America,645965.75
+2022-10-01,2022,10,Elite Plus,Asia,327148.15
+2022-10-01,2022,10,Elite Plus,Europe,1083378.48
+2022-10-01,2022,10,Elite Plus,Latin America,136534.49
+2022-10-01,2022,10,Elite Plus,North America,2778333.32
+2022-11-01,2022,11,Classic,Asia,29171.41
+2022-11-01,2022,11,Classic,Europe,147745.84
+2022-11-01,2022,11,Classic,Latin America,249354.85
+2022-11-01,2022,11,Classic,North America,552559.99
+2022-11-01,2022,11,Elite Plus,Asia,293893.38
+2022-11-01,2022,11,Elite Plus,Europe,1011586.6
+2022-11-01,2022,11,Elite Plus,Latin America,115819.08
+2022-11-01,2022,11,Elite Plus,North America,2603651.13
+2022-12-01,2022,12,Classic,Asia,25366.3
+2022-12-01,2022,12,Classic,Europe,143300.84
+2022-12-01,2022,12,Classic,Latin America,236351.9
+2022-12-01,2022,12,Classic,North America,502574.34
+2022-12-01,2022,12,Elite Plus,Asia,276506.03
+2022-12-01,2022,12,Elite Plus,Europe,943603.34
+2022-12-01,2022,12,Elite Plus,Latin America,108540.36
+2022-12-01,2022,12,Elite Plus,North America,2369173.83
+2023-01-01,2023,1,Classic,Asia,21344.28
+2023-01-01,2023,1,Classic,Europe,133531.54
+2023-01-01,2023,1,Classic,Latin America,221266.73
+2023-01-01,2023,1,Classic,North America,493525.89
+2023-01-01,2023,1,Elite Plus,Asia,253401.65
+2023-01-01,2023,1,Elite Plus,Europe,816861.93
+2023-01-01,2023,1,Elite Plus,Latin America,115462.55
+2023-01-01,2023,1,Elite Plus,North America,2189346.41
+2023-02-01,2023,2,Classic,Asia,21344.28
+2023-02-01,2023,2,Classic,Europe,129542.08
+2023-02-01,2023,2,Classic,Latin America,210990.01
+2023-02-01,2023,2,Classic,North America,490437.43
+2023-02-01,2023,2,Elite Plus,Asia,230468.88
+2023-02-01,2023,2,Elite Plus,Europe,819098.01
+2023-02-01,2023,2,Elite Plus,Latin America,83399.96
+2023-02-01,2023,2,Elite Plus,North America,2159708.92
+2023-03-01,2023,3,Classic,Asia,21344.28
+2023-03-01,2023,3,Classic,Europe,129542.08
+2023-03-01,2023,3,Classic,Latin America,196340.62
+2023-03-01,2023,3,Classic,North America,483614.08
+2023-03-01,2023,3,Elite Plus,Asia,211245.82
+2023-03-01,2023,3,Elite Plus,Europe,735621.79
+2023-03-01,2023,3,Elite Plus,Latin America,80203.09
+2023-03-01,2023,3,Elite Plus,North America,2010612.5
+2023-04-01,2023,4,Classic,Asia,19750.91
+2023-04-01,2023,4,Classic,Europe,129542.08
+2023-04-01,2023,4,Classic,Latin America,191817.71
+2023-04-01,2023,4,Classic,North America,478959.33
+2023-04-01,2023,4,Elite Plus,Asia,205898.47
+2023-04-01,2023,4,Elite Plus,Europe,703664.9
+2023-04-01,2023,4,Elite Plus,Latin America,75176.37
+2023-04-01,2023,4,Elite Plus,North America,1982233.2
+2023-05-01,2023,5,Classic,Asia,19750.91
+2023-05-01,2023,5,Classic,Europe,129542.08
+2023-05-01,2023,5,Classic,Latin America,182694.88
+2023-05-01,2023,5,Classic,North America,478959.33
+2023-05-01,2023,5,Elite Plus,Asia,201565.6
+2023-05-01,2023,5,Elite Plus,Europe,670170.12
+2023-05-01,2023,5,Elite Plus,Latin America,70902.82
+2023-05-01,2023,5,Elite Plus,North America,2004445.69
+2023-06-01,2023,6,Classic,Asia,13440.27
+2023-06-01,2023,6,Classic,Europe,129487.0
+2023-06-01,2023,6,Classic,Latin America,174330.23
+2023-06-01,2023,6,Classic,North America,462562.37
+2023-06-01,2023,6,Elite Plus,Asia,193414.14
+2023-06-01,2023,6,Elite Plus,Europe,662819.15
+2023-06-01,2023,6,Elite Plus,Latin America,70848.5
+2023-06-01,2023,6,Elite Plus,North America,1727391.3
+2023-07-01,2023,7,Classic,Asia,11360.57
+2023-07-01,2023,7,Classic,Europe,129487.0
+2023-07-01,2023,7,Classic,Latin America,165297.86
+2023-07-01,2023,7,Classic,North America,429120.12
+2023-07-01,2023,7,Elite Plus,Asia,173322.54
+2023-07-01,2023,7,Elite Plus,Europe,625609.66
+2023-07-01,2023,7,Elite Plus,Latin America,70053.32
+2023-07-01,2023,7,Elite Plus,North America,1642352.8
+2023-08-01,2023,8,Classic,Asia,11360.57
+2023-08-01,2023,8,Classic,Europe,124044.04
+2023-08-01,2023,8,Classic,Latin America,147747.74
+2023-08-01,2023,8,Classic,North America,429120.12
+2023-08-01,2023,8,Elite Plus,Asia,166578.69
+2023-08-01,2023,8,Elite Plus,Europe,577031.64
+2023-08-01,2023,8,Elite Plus,Latin America,69781.1
+2023-08-01,2023,8,Elite Plus,North America,1531239.22
+2023-09-01,2023,9,Classic,Asia,11360.57
+2023-09-01,2023,9,Classic,Europe,124044.04
+2023-09-01,2023,9,Classic,Latin America,146872.55
+2023-09-01,2023,9,Classic,North America,420433.72
+2023-09-01,2023,9,Elite Plus,Asia,141991.17
+2023-09-01,2023,9,Elite Plus,Europe,524064.0
+2023-09-01,2023,9,Elite Plus,Latin America,69764.08
+2023-09-01,2023,9,Elite Plus,North America,1526011.92
+2023-10-01,2023,10,Classic,Asia,11360.57
+2023-10-01,2023,10,Classic,Europe,123271.99
+2023-10-01,2023,10,Classic,Latin America,134922.18
+2023-10-01,2023,10,Classic,North America,433976.76
+2023-10-01,2023,10,Elite Plus,Asia,116147.42
+2023-10-01,2023,10,Elite Plus,Europe,464683.76
+2023-10-01,2023,10,Elite Plus,Latin America,66754.83
+2023-10-01,2023,10,Elite Plus,North America,1415180.36
+2023-11-01,2023,11,Classic,Asia,11360.57
+2023-11-01,2023,11,Classic,Europe,123175.57
+2023-11-01,2023,11,Classic,Latin America,134922.18
+2023-11-01,2023,11,Classic,North America,254915.86
+2023-11-01,2023,11,Elite Plus,Asia,109417.89
+2023-11-01,2023,11,Elite Plus,Europe,422399.88
+2023-11-01,2023,11,Elite Plus,Latin America,65080.24
+2023-11-01,2023,11,Elite Plus,North America,1294224.7
+2023-12-01,2023,12,Classic,Asia,8545.33
+2023-12-01,2023,12,Classic,Europe,122605.71
+2023-12-01,2023,12,Classic,Latin America,86085.56
+2023-12-01,2023,12,Classic,North America,254915.86
+2023-12-01,2023,12,Elite Plus,Asia,96606.72
+2023-12-01,2023,12,Elite Plus,Europe,376774.86
+2023-12-01,2023,12,Elite Plus,Latin America,65080.24
+2023-12-01,2023,12,Elite Plus,North America,1211674.5
+2024-01-01,2024,1,Classic,Asia,8545.33
+2024-01-01,2024,1,Classic,Europe,122605.71
+2024-01-01,2024,1,Classic,Latin America,80653.11
+2024-01-01,2024,1,Classic,North America,226498.1
+2024-01-01,2024,1,Elite Plus,Asia,91320.32
+2024-01-01,2024,1,Elite Plus,Europe,340311.04
+2024-01-01,2024,1,Elite Plus,Latin America,59544.15
+2024-01-01,2024,1,Elite Plus,North America,1168132.63
+2024-02-01,2024,2,Classic,Asia,6616.67
+2024-02-01,2024,2,Classic,Europe,118502.3
+2024-02-01,2024,2,Classic,Latin America,78224.61
+2024-02-01,2024,2,Classic,North America,225915.24
+2024-02-01,2024,2,Elite Plus,Asia,88363.27
+2024-02-01,2024,2,Elite Plus,Europe,262504.83
+2024-02-01,2024,2,Elite Plus,Latin America,54117.19
+2024-02-01,2024,2,Elite Plus,North America,978225.39
+2024-03-01,2024,3,Classic,Asia,6616.67
+2024-03-01,2024,3,Classic,Europe,104032.42
+2024-03-01,2024,3,Classic,Latin America,76516.95
+2024-03-01,2024,3,Classic,North America,225915.24
+2024-03-01,2024,3,Elite Plus,Asia,63463.94
+2024-03-01,2024,3,Elite Plus,Europe,221025.01
+2024-03-01,2024,3,Elite Plus,Latin America,52166.18
+2024-03-01,2024,3,Elite Plus,North America,910582.8
+2024-04-01,2024,4,Classic,Asia,4879.33
+2024-04-01,2024,4,Classic,Europe,104032.42
+2024-04-01,2024,4,Classic,Latin America,72187.95
+2024-04-01,2024,4,Classic,North America,213751.68
+2024-04-01,2024,4,Elite Plus,Asia,55705.75
+2024-04-01,2024,4,Elite Plus,Europe,200561.09
+2024-04-01,2024,4,Elite Plus,Latin America,52006.18
+2024-04-01,2024,4,Elite Plus,North America,857316.09
+2024-05-01,2024,5,Classic,Asia,4879.33
+2024-05-01,2024,5,Classic,Europe,104032.42
+2024-05-01,2024,5,Classic,Latin America,71547.4
+2024-05-01,2024,5,Classic,North America,213751.68
+2024-05-01,2024,5,Elite Plus,Asia,54370.08
+2024-05-01,2024,5,Elite Plus,Europe,173337.27
+2024-05-01,2024,5,Elite Plus,Latin America,46215.78
+2024-05-01,2024,5,Elite Plus,North America,765021.32
+2024-06-01,2024,6,Classic,Asia,4879.33
+2024-06-01,2024,6,Classic,Europe,82133.75
+2024-06-01,2024,6,Classic,Latin America,53182.73
+2024-06-01,2024,6,Classic,North America,182550.01
+2024-06-01,2024,6,Elite Plus,Asia,48549.08
+2024-06-01,2024,6,Elite Plus,Europe,144069.84
+2024-06-01,2024,6,Elite Plus,Latin America,42163.78
+2024-06-01,2024,6,Elite Plus,North America,667649.9
+2024-07-01,2024,7,Classic,Asia,4879.33
+2024-07-01,2024,7,Classic,Europe,78177.75
+2024-07-01,2024,7,Classic,Latin America,45548.4
+2024-07-01,2024,7,Classic,North America,178085.68
+2024-07-01,2024,7,Elite Plus,Asia,44588.95
+2024-07-01,2024,7,Elite Plus,Europe,108242.05
+2024-07-01,2024,7,Elite Plus,Latin America,41353.78
+2024-07-01,2024,7,Elite Plus,North America,586898.77
+2024-08-01,2024,8,Classic,Europe,78177.75
+2024-08-01,2024,8,Classic,Latin America,36235.73
+2024-08-01,2024,8,Classic,North America,176623.68
+2024-08-01,2024,8,Elite Plus,Asia,31743.62
+2024-08-01,2024,8,Elite Plus,Europe,87870.11
+2024-08-01,2024,8,Elite Plus,Latin America,40371.78
+2024-08-01,2024,8,Elite Plus,North America,538435.53

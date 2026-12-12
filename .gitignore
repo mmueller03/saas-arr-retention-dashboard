@@ -5,3 +5,7 @@ Thumbs.db
 desktop.ini
 .DS_Store
 *.hyper
+# Course files (GB895, UW-Madison). Not redistributed; see docs/02_data_sources.md.
+data/raw/*
+!data/raw/README.md
+workbook/*.twb

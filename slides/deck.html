@@ -39,7 +39,7 @@ b { color: #1a1a1a; }
 .step h3 { font-size: 27px; margin: 6px 0 12px; }
 .step p { margin: 0; font-size: 23px; }
 .shot { display: block; border: 2px solid #d9dde2; border-radius: 8px; }
-.shot.wide { height: 610px; margin: -10px auto 0; }
+.shot.wide { height: 570px; margin: -14px auto 0; }
 ul { margin: 0; padding-left: 30px; } li { margin-bottom: 14px; }
 ul.sm li { font-size: 23px; }
 code { font-size: 18px; color: #1f5a8c; }
@@ -104,18 +104,18 @@ The data was not cut off: 505 contracts run past January 2024, some into 2026.</
 </div>
 <div class='legend'><span><i style='background:#1f5a8c'></i>Jan 1, 2022</span><span><i style='background:#e0915c'></i>Jan 1, 2024</span></div>
 <p class='take'>Every group lost between 79% and 90% of its ARR. A problem this even points to the whole sales engine,
-not one product or market.</p><div class='foot'>8 / 13</div></section><section class='slide' id='s9'><p class='k'>Tableau dashboard</p><h2>Dashboard 1: ARR overview</h2>
-<img class='shot wide' src='../reports/screenshots/arr_overview.png' alt='' />
-<p class='take'>Headline numbers, monthly ARR, the ARR bridge and a table with every bridge number. Built in Tableau Desktop; workbook in the GitHub repository.</p><div class='foot'>9 / 13</div></section><section class='slide' id='s10'><p class='k'>Tableau dashboard</p><h2>Dashboard 2: why ARR fell</h2>
-<img class='shot wide' src='../reports/screenshots/why_arr_fell.png' alt='' />
-<p class='take'>First-time customers use a FIXED level-of-detail calculation: a contract that starts on the customer's first start date.</p><div class='foot'>10 / 13</div></section><section class='slide' id='s11'><p class='k'>Recommendations</p><h2>Recommendations and how to measure them</h2>
+not one product or market.</p><div class='foot'>8 / 13</div></section><section class='slide' id='s9'><p class='k'>Recommendations</p><h2>Recommendations and how to measure them</h2>
 <table class='tbl recs'><tr><th>Recommendation</th><th>Proposed action</th><th>Success metric</th></tr>
 <tr><td><b>Find out why new sales stopped</b></td><td>Review the 2021 to 2022 sales pipeline, pricing changes and sales team capacity.</td><td>New contracts and new-customer ARR per quarter</td></tr><tr><td><b>Protect the remaining base</b></td><td>Score renewals by churn risk and focus account managers on the high-value, high-risk customers.</td><td>Gross retention, ARR lost to churn</td></tr><tr><td><b>Grow existing accounts</b></td><td>Expansion covered churn in 2020 and 2021; rebuild upgrade and cross-sell offers.</td><td>Net retention above 100%</td></tr><tr><td><b>Watch the bridge monthly</b></td><td>Report new, expansion, contraction and churn every month, not once a year.</td><td>Time from a drop to a response</td></tr>
-</table><div class='foot'>11 / 13</div></section><section class='slide' id='s12'><p class='k'>Appendix</p><h2>Data validation and limitations</h2>
+</table><div class='foot'>9 / 13</div></section><section class='slide' id='s10'><p class='k'>Appendix</p><h2>Data validation and limitations</h2>
 <div class='two'>
   <div><h3>Data validation (74 of 74 checks pass)</h3><ul class='sm'><li>Python and SQL agree on every year, customer and month</li><li>Matches the course&#x27;s published ARR table and quarterly totals to the cent</li><li>Each bridge adds up; each year&#x27;s end equals the next year&#x27;s start</li><li>Checker tested by changing one number on purpose</li><li>Every dashboard number matched to the answer key</li></ul></div>
   <div><h3>Limitations</h3><ul class='sm'><li>Synthetic course data: it shows the method, not a real company&#x27;s results.</li><li>Two of five product families, so retention runs lower than company-wide figures.</li><li>No pipeline, pricing or cancellation reasons: the data shows what happened, not why.</li><li>2024 is a part year (contracts start up to August).</li><li>2018 and 2019 start from very small bases.</li></ul></div>
-</div><div class='foot'>12 / 13</div></section><section class='slide' id='s13'><p class='k'>Project files</p><h2>Project files and links</h2>
+</div><div class='foot'>10 / 13</div></section><section class='slide' id='s11'><p class='k'>Tableau dashboard</p><h2>Dashboard 1: ARR overview</h2>
+<img class='shot wide' src='../reports/screenshots/arr_overview.png' alt='' />
+<p class='take'>Screenshot from Tableau Desktop. The workbook can't run inside this page: download the .twbx from the links on the last slide and open it in Tableau Desktop or the free Tableau Public app.</p><div class='foot'>11 / 13</div></section><section class='slide' id='s12'><p class='k'>Tableau dashboard</p><h2>Dashboard 2: why ARR fell</h2>
+<img class='shot wide' src='../reports/screenshots/why_arr_fell.png' alt='' />
+<p class='take'>First-time customers use a FIXED level-of-detail calculation: a contract that starts on the customer's first start date.</p><div class='foot'>12 / 13</div></section><section class='slide' id='s13'><p class='k'>Project files</p><h2>Project files and links</h2>
 <table class='tbl links'><tr><th>File</th><th>Where</th><th>What it is</th></tr>
 <tr><td><b>Tableau workbook (.twbx)</b></td><td><code>github.com/mmueller03/saas-arr-retention-dashboard/raw/main/workbook/saas_arr_retention.twbx</code></td><td>Opens in Tableau Desktop or the free Tableau Public app</td></tr><tr><td><b>GitHub repository</b></td><td><code>github.com/mmueller03/saas-arr-retention-dashboard</code></td><td>README, every script, data and report</td></tr><tr><td><b>Data cleaning log</b></td><td><code>github.com/mmueller03/saas-arr-retention-dashboard/blob/main/docs/04_data_cleaning_log.md</code></td><td>10 documented decisions</td></tr><tr><td><b>Validation report</b></td><td><code>github.com/mmueller03/saas-arr-retention-dashboard/blob/main/reports/validation_report.txt</code></td><td>74 of 74 checks</td></tr><tr><td><b>Python and SQL scripts</b></td><td><code>github.com/mmueller03/saas-arr-retention-dashboard/tree/main/scripts</code></td><td>Profile, prep, SQL answer key, validation, Tableau builder</td></tr><tr><td><b>Slides (PDF)</b></td><td><code>github.com/mmueller03/saas-arr-retention-dashboard/raw/main/slides/saas_arr_retention_slides.pdf</code></td><td>This deck</td></tr><tr><td><b>Churn prediction model (same capstone)</b></td><td><code>github.com/mmueller03/model_deploy_test</code></td><td>ROC-AUC 0.912 model and Streamlit app</td></tr>
 </table><div class='foot'>13 / 13</div></section></body></html>

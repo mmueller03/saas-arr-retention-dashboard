@@ -354,8 +354,11 @@ rather than one weak product or market.
 # 9 ---------------------------------------------------------------
 slide("Tableau dashboard", "Dashboard 1: ARR overview", f"""
 <img class='shot wide' src='../reports/screenshots/arr_overview.png' alt='' />
-<p class='take'>Headline numbers, monthly ARR, the ARR bridge and a table with every bridge number. Built in Tableau Desktop; workbook in the GitHub repository.</p>""", """
-This is the first Tableau dashboard.
+<p class='take'>Screenshot from Tableau Desktop. The workbook can't run inside this page: download the .twbx from the links on the last slide and open it in Tableau Desktop or the free Tableau Public app.</p>""", """
+To finish, here's what the Tableau workbook looks like. It can't run inside this page, so these are screenshots,
+and the download link is on the last slide.
+
+This is the first dashboard.
 At the top are the four headline numbers: ARR in January 2022 and 2024, new-customer ARR in 2022, and net retention in 2022.
 Below are the monthly ARR trend, the ARR bridge, and a table with every number in the bridge.
 
@@ -449,6 +452,13 @@ The churn prediction model from the same capstone is linked too.
 """, "Links: Tableau workbook, GitHub repository, cleaning log, validation report, scripts, slides PDF, churn model repository.")
 LINKS = links
 
+# The Tableau dashboards are shown near the end as a demonstration, just before the links slide,
+# because the workbook itself can't run inside this page.
+demo = [x for x in SLIDES if x["kicker"] == "Tableau dashboard"]
+SLIDES = [x for x in SLIDES if x not in demo[:]][:-1] + demo + [SLIDES[-1]]
+for i, x in enumerate(SLIDES, 1):
+    x["n"] = i
+
 
 # ---------- render ----------
 CSS = f"""
@@ -492,7 +502,7 @@ b {{ color: {INK}; }}
 .step h3 {{ font-size: 27px; margin: 6px 0 12px; }}
 .step p {{ margin: 0; font-size: 23px; }}
 .shot {{ display: block; border: 2px solid {LINE}; border-radius: 8px; }}
-.shot.wide {{ height: 610px; margin: -10px auto 0; }}
+.shot.wide {{ height: 570px; margin: -14px auto 0; }}
 ul {{ margin: 0; padding-left: 30px; }} li {{ margin-bottom: 14px; }}
 ul.sm li {{ font-size: 23px; }}
 code {{ font-size: 18px; color: {BLUE}; }}

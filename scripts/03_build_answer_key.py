@@ -88,6 +88,11 @@ QUERIES = {
                COUNT(DISTINCT CASE WHEN start_date = first_start THEN customer_name END) AS first_time_customers
         FROM firsts GROUP BY start_year ORDER BY start_year""",
 
+    # Contracts started each month. A steady fade (not a sudden stop) is evidence against a cut-off export.
+    "contract_starts_by_month": """
+        SELECT substr(start_date, 1, 7) AS start_month, COUNT(*) AS contracts
+        FROM contracts GROUP BY start_month ORDER BY start_month""",
+
     # Data checks used in the write-up.
     "data_checks": """
         SELECT
@@ -189,6 +194,20 @@ def main():
         ("first_time_customers_2022", starts[2022]["first_time_customers"]),
         ("first_time_customers_2023", starts.get(2023, {}).get("first_time_customers", 0)),
         ("customers_jan_2022", wf[2022]["customers_beginning"]), ("customers_jan_2024", wf[2023]["customers_ending"]),
+        # What changed between 2021 and 2022, and what 2022 would have ended at with 2021's gains
+        # (every other 2022 number held fixed: an illustration, not a forecast).
+        ("churn_2021", wf[2021]["churn_arr"]),
+        ("expansion_2021", wf[2021]["expansion_arr"]), ("expansion_2022", wf[2022]["expansion_arr"]),
+        ("churn_increase_2021_to_2022", wf[2021]["churn_arr"] - wf[2022]["churn_arr"]),
+        ("expansion_drop_2021_to_2022", wf[2021]["expansion_arr"] - wf[2022]["expansion_arr"]),
+        ("new_arr_drop_2021_to_2022", wf[2021]["new_arr"] - wf[2022]["new_arr"]),
+        ("scenario_2022_end_actual", wf[2022]["ending_arr"]),
+        ("scenario_2022_end_with_2021_new", wf[2022]["ending_arr"] + wf[2021]["new_arr"] - wf[2022]["new_arr"]),
+        ("scenario_2022_end_with_2021_expansion", wf[2022]["ending_arr"] + wf[2021]["expansion_arr"] - wf[2022]["expansion_arr"]),
+        ("scenario_2022_end_with_2021_new_and_expansion", wf[2022]["ending_arr"] + wf[2021]["new_arr"] - wf[2022]["new_arr"]
+         + wf[2021]["expansion_arr"] - wf[2022]["expansion_arr"]),
+        ("peak_contract_start_month", max(res["contract_starts_by_month"], key=lambda r: r["contracts"])["start_month"]),
+        ("peak_contract_start_month_contracts", max(r["contracts"] for r in res["contract_starts_by_month"])),
     ]
     findings = [{"finding": k, "value": v} for k, v in f]
     save("findings", findings)

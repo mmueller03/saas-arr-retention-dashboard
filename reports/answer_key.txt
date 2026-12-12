@@ -100,3 +100,15 @@ Findings
   first_time_customers_2023            0
   customers_jan_2022                   1036
   customers_jan_2024                   160
+  churn_2021                           -947,204.4203
+  expansion_2021                       3,676,210.5434
+  expansion_2022                       641,237.4331
+  churn_increase_2021_to_2022          5,517,379.7506
+  expansion_drop_2021_to_2022          3,034,973.1103
+  new_arr_drop_2021_to_2022            2,115,670.4577
+  scenario_2022_end_actual             4,244,740.9780
+  scenario_2022_end_with_2021_new      6,360,411.4357
+  scenario_2022_end_with_2021_expansion 7,279,714.0884
+  scenario_2022_end_with_2021_new_and_expansion 9,395,384.5461
+  peak_contract_start_month            2021-06
+  peak_contract_start_month_contracts  400

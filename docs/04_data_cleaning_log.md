@@ -33,7 +33,7 @@ Every decision between the raw course file and the clean files is listed here, w
 
 ## Considered and left alone
 
-- **Was the data cut off?** A fall this steep can be a sign of a truncated export. It is not: 505 contracts end after January 1, 2024, the latest ends in October 2026, and contracts start up to August 2024. New contracts did stop.
+- **Was the data cut off?** A fall this steep can be a sign of a truncated export. The evidence is against it: contract starts fade month by month from a peak of 400 in June 2021 to 20 in December 2022 and do not stop on one date, contracts still start up to August 2024, and 505 contracts end after January 1, 2024 (the latest in October 2026). The file alone can't confirm that every new contract was captured; sales records would be needed for that.
 - **2018 and 2019 retention.** On January 1, 2018 there was one customer ($4,931), and on January 1, 2019 there were 239. Retention on bases that small swings wildly, so the dashboard leaves 2018 out and the notes say so.
 - **Monthly contracts.** 866 contracts are 29 to 31 days long. Annualizing them multiplies their bookings by about 12. That is the correct ARR for a monthly subscriber, so it was kept.
 - **The ARR peak.** The January snapshots peak at $11.4M (Jan 2022), but the monthly snapshots peak at $12.6M on Nov 1, 2021. The write-up uses January-to-January numbers for the bridge and names the true monthly peak.

@@ -16,12 +16,16 @@ By Michael Mueller. Optima Life Graduate Capstone (GB895, M.S. Business Analytic
 | | |
 |---|---|
 | ARR, Jan 1, 2022 to Jan 1, 2024 | **$11.4M to $2.1M, down 82%** (the monthly peak was $12.6M on Nov 1, 2021) |
+| ARR lost to churn, 2021 to 2022 | **$947K to $6.46M** (57% of 2022's $11.44M starting ARR) |
+| Expansion ARR (upgrades), 2021 to 2022 | **$3.68M to $641K** |
 | New-customer ARR, 2021 to 2022 | **$2.13M to $12K** |
 | First-time customers, 2020 / 2021 / 2022 / 2023 | **657 / 419 / 1 / 0** |
-| ARR lost to churn in 2022 | **$6.46M of an $11.44M starting base** (57%) |
 | Net retention, 2020 / 2021 / 2022 | **106.0% / 111.5% / 37.0%** |
+| 2022 ARR with 2021's new sales and upgrades restored | **still down 18%** (down 44% with new sales alone) |
 
-The decline started as an acquisition collapse: contracts started fell 86% in one year and first-time customers stopped. While new customers were arriving, upgrades from existing customers more than covered churn (net retention above 100%). Once they stopped, churn had nothing to offset it. Every product family and region fell by 79% to 90%, which points to something company-wide rather than one product or market.
+Three things changed at once in 2022: churn rose by $5.5M, upgrades from existing customers fell by $3.0M, and new-customer ARR fell by $2.1M. Churn was the largest, so renewals come first in the recommendations. In 2020 and 2021, upgrades had more than covered churn (net retention above 100%); when they slowed, nothing did.
+
+Both product families and all four regions fell, by 79% to 90%. The data covers two of the company's five product families, so customers who moved to another family would look like churn here. Contract starts faded month by month from mid-2021 and did not stop on one date, which makes a cut-off export unlikely, but the file alone can't confirm that every new contract was captured.
 
 ## Project status
 
@@ -33,7 +37,7 @@ The decline started as an acquisition collapse: contracts started fell 86% in on
 | 4. Data cleaning | Ten numbered decisions, each with a reason | `docs/04_data_cleaning_log.md`, `scripts/02_prep_arr_data.py` | Done |
 | 5. Data validation | SQL answer key; Python against SQL against the course's published table | `scripts/03_build_answer_key.py`, `scripts/04_validate_results.py`, `reports/validation_report.txt` | Done, 74 of 74 checks pass |
 | 6. Dashboard | Two Tableau dashboards, every number checked against the answer key | `scripts/05_build_tableau_workbook.py`, `workbook/saas_arr_retention.twbx`, `reports/screenshots/` | Done |
-| 7. Presentation | 13 slides with speaker notes | `scripts/06_build_slides.py`, `slides/`, `index.html` | Done |
+| 7. Presentation | 14 slides with speaker notes | `scripts/06_build_slides.py`, `slides/`, `index.html` | Done |
 
 ## Dashboards
 

@@ -378,14 +378,14 @@ def legend_runs(colours):
 
 
 DASHBOARDS = [
-    ("ARR Overview", "ARR fell 82% in two years after new business stopped",
+    ("ARR Overview", "ARR fell 82% in two years as churn rose and new sales and upgrades fell",
      "ARR is each contract's bookings spread over a year, counted on the days the contract is active. "
      "The bridge compares each customer's ARR on one January 1 with the next. ARR peaked at $12.6M on Nov 1, 2021.",
      [("KPI ARR Jan 2022", 0, 9, 25, 15), ("KPI ARR Jan 2024", 25, 9, 25, 15),
       ("KPI New ARR 2022", 50, 9, 25, 15), ("KPI Net Retention 2022", 75, 9, 25, 15),
       ("ARR Trend", 0, 24, 46, 63), ("ARR Bridge", 46, 24, 54, 35), ("Bridge Table", 46, 63, 54, 24)],
      [(46, 59, 54, 4, COMPONENT_COLOURS)]),
-    ("Why ARR Fell", "First-time customers stopped arriving after 2021, and existing customers could not carry ARR",
+    ("Why ARR Fell", "First-time customers fell to 1 in 2022, and net retention fell to 37%",
      "Gross retention counts only losses (cannot pass 100%). Net retention also counts upgrades: above 100% means "
      "existing customers grew. 2018 has a one-customer base and is left out of retention. 2024 runs to August only.",
      [("Contract Starts", 0, 9, 50, 40), ("Retention", 50, 9, 50, 40),

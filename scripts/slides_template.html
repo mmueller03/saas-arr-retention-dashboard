@@ -35,6 +35,7 @@
   .dots button { width: 28px; height: 28px; padding: 0; border-radius: 6px; font-size: .74rem; color: var(--muted); }
   .dots button[aria-current="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
   .hint { color: var(--muted); font-size: .82rem; margin: 0; }
+  #fullsize { font-size: .95rem; font-weight: 700; }
   .files { width: 100%; max-width: 1100px; margin: 4px 0 0; padding: 14px 20px; border-radius: 10px; background: #e8f0f7; }
   .files h3 { margin: 0 0 6px; font-size: 1rem; color: var(--navy); }
   .files ul { margin: 0; padding-left: 20px; color: var(--muted); font-size: .92rem; }
@@ -75,6 +76,7 @@
       <button id="full" type="button">Full screen</button>
       <div class="dots" id="dots"></div>
     </div>
+    <p class="hint" id="fullsize" hidden><a id="fulllink" href="#" target="_blank" rel="noopener">Open the full-size dashboard image</a></p>
     <section class="files" id="files" hidden aria-label="Project files">
       <h3>That's the end of the presentation. Project files:</h3>
       <ul><!--LINKS--></ul>
@@ -109,6 +111,8 @@ function show(next) {
   $('prev').disabled = i === 0;
   $('next').disabled = i === SLIDES.length - 1;
   $('files').hidden = i !== SLIDES.length - 1;
+  $('fullsize').hidden = !s.full;
+  if (s.full) { $('fulllink').href = s.full; }
   [...$('dots').children].forEach((b, idx) => b.setAttribute('aria-current', idx === i ? 'true' : 'false'));
   history.replaceState(null, '', '#slide-' + s.n);
 }

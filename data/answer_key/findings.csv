@@ -22,3 +22,15 @@ first_time_customers_2022,1
 first_time_customers_2023,0
 customers_jan_2022,1036
 customers_jan_2024,160
+churn_2021,-947204.4203233751
+expansion_2021,3676210.5434324937
+expansion_2022,641237.4331077284
+churn_increase_2021_to_2022,5517379.750625834
+expansion_drop_2021_to_2022,3034973.1103247656
+new_arr_drop_2021_to_2022,2115670.457699045
+scenario_2022_end_actual,4244740.978031116
+scenario_2022_end_with_2021_new,6360411.435730161
+scenario_2022_end_with_2021_expansion,7279714.088355881
+scenario_2022_end_with_2021_new_and_expansion,9395384.546054928
+peak_contract_start_month,2021-06
+peak_contract_start_month_contracts,400

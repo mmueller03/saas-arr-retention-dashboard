@@ -4,50 +4,53 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SaaS ARR and Retention Analysis | Michael Mueller</title>
-<meta name="description" content="ARR, ARR bridge and gross and net retention for 8,259 subscription contracts (Optima Life graduate capstone, UW-Madison), rebuilt in Python, validated in SQL against the course's published totals, and presented in two Tableau dashboards.">
+<meta name="description" content="ARR, the ARR bridge and gross and net retention for 8,259 subscription contracts (Optima Life graduate capstone, UW-Madison), rebuilt in Python, validated in SQL against the course's published totals, and presented in two Tableau dashboards. Slides with the full speaker script.">
 <style>
-  :root { --navy: #13324d; --city: #1f5a8c; --resort: #a8410c; --ink: #1a1a1a; --muted: #404040; --line: #d9dde2; --paper: #f4f6f8; }
+  :root { --navy: #13324d; --blue: #1f5a8c; --ink: #1a1a1a; --muted: #404040; --line: #d9dde2; --paper: #f4f6f8; }
   * { box-sizing: border-box; }
-  body { margin: 0; font: 16px/1.6 "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; color: var(--ink); background: var(--paper); }
-  a { color: var(--city); }
-  header { background: var(--navy); color: #fff; padding: 22px 28px; display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; justify-content: space-between; }
-  header h1 { margin: 0; font-size: 1.3rem; }
-  header .by { margin: 2px 0 0; color: #d6e2ee; font-size: .92rem; }
+  body { margin: 0; font: 16px/1.65 "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; color: var(--ink); background: var(--paper); }
+  a { color: var(--blue); }
+  header { background: var(--navy); color: #fff; padding: 18px 28px; display: flex; flex-wrap: wrap; gap: 10px 28px; align-items: center; justify-content: space-between; }
+  header h1 { margin: 0; font-size: 1.25rem; }
+  header p { margin: 2px 0 0; color: #d6e2ee; font-size: .88rem; }
   header nav { display: flex; gap: 10px; flex-wrap: wrap; }
-  header nav a { color: #fff; text-decoration: none; border: 1px solid #5d7d99; border-radius: 999px; padding: 6px 14px; font-weight: 600; font-size: .9rem; }
+  header nav a { color: #fff; text-decoration: none; border: 1px solid #5d7d99; border-radius: 999px; padding: 5px 14px; font-weight: 600; font-size: .88rem; }
   header nav a:hover { background: #fff; color: var(--navy); }
-  .summary { max-width: 1180px; margin: 0 auto; padding: 22px 28px 4px; display: grid; grid-template-columns: 1.3fr 1fr; gap: 28px; }
-  .summary p { margin: 0 0 8px; color: var(--muted); }
-  .summary ul { margin: 0; padding-left: 20px; color: var(--muted); }
-  .summary b { color: var(--ink); }
-  .stage { max-width: 1180px; margin: 0 auto; padding: 16px 28px 40px; }
-  .frame { background: #fff; border-radius: 8px; box-shadow: 0 2px 4px rgba(7,44,51,.08), 0 12px 32px rgba(7,44,51,.14); overflow: hidden; }
-  .frame img { width: 100%; display: block; }
-  .frame:fullscreen { display: flex; align-items: center; justify-content: center; background: #000; border-radius: 0; }
-  .frame:fullscreen img { width: auto; max-width: 100vw; max-height: 100vh; }
-  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; }
-  button, select { font: inherit; font-weight: 600; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--navy); cursor: pointer; }
-  select { max-width: 100%; flex: 1 1 280px; font-weight: 500; border-radius: 10px; }
-  button:hover:not(:disabled), select:hover { border-color: var(--city); }
+  .wrap { display: grid; grid-template-columns: minmax(300px, 27rem) 1fr; min-height: calc(100vh - 80px); }
+  .notes { padding: 30px 28px 60px; border-right: 1px solid var(--line); background: #fff; }
+  .kicker { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--blue); font-weight: 700; margin: 0 0 6px; }
+  .notes h2 { margin: 0 0 20px; font-size: 1.3rem; line-height: 1.3; color: var(--navy); }
+  .script { white-space: pre-wrap; color: #262626; }
+  .stage { padding: 30px; display: flex; flex-direction: column; gap: 16px; align-items: center; }
+  .frame { width: 100%; max-width: 1100px; }
+  .frame img { width: 100%; display: block; border-radius: 8px; box-shadow: 0 2px 4px rgba(7,44,51,.08), 0 12px 32px rgba(7,44,51,.14); }
+  .frame:fullscreen { display: flex; align-items: center; justify-content: center; background: #000; max-width: none; }
+  .frame:fullscreen img { width: auto; max-width: 100vw; max-height: 100vh; border-radius: 0; }
+  .bar { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; width: 100%; max-width: 1100px; }
+  button { font: inherit; font-weight: 600; padding: 8px 18px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--navy); cursor: pointer; }
+  button:hover:not(:disabled) { border-color: var(--blue); color: var(--blue); }
   button:disabled { opacity: .38; cursor: default; }
-  button[aria-pressed="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
   .count { font-variant-numeric: tabular-nums; color: var(--muted); font-size: .9rem; }
-  .notes { margin-top: 16px; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 18px 22px; }
-  .notes[hidden] { display: none; }
-  .notes .kicker { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--city); font-weight: 700; margin: 0 0 4px; }
-  .notes h2 { margin: 0 0 10px; font-size: 1.1rem; }
-  .script { white-space: pre-wrap; color: #262626; margin: 0; }
-  .hint { color: var(--muted); font-size: .82rem; margin: 10px 0 0; }
-  @media (max-width: 800px) { .summary { grid-template-columns: 1fr; } }
-  .files { max-width: 1180px; margin: 0 auto; padding: 0 28px 40px; color: var(--muted); }
-  .files h2 { font-size: 1.1rem; color: var(--ink); }
+  .dots { display: flex; gap: 6px; margin-left: auto; flex-wrap: wrap; }
+  .dots button { width: 28px; height: 28px; padding: 0; border-radius: 6px; font-size: .74rem; color: var(--muted); }
+  .dots button[aria-current="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+  .hint { color: var(--muted); font-size: .82rem; margin: 0; }
+  .files { width: 100%; max-width: 1100px; margin: 4px 0 0; padding: 14px 20px; border-radius: 10px; background: #e8f0f7; }
+  .files h3 { margin: 0 0 6px; font-size: 1rem; color: var(--navy); }
+  .files ul { margin: 0; padding-left: 20px; color: var(--muted); font-size: .92rem; }
+  .files a { font-weight: 700; }
+  @media (max-width: 900px) {
+    .wrap { grid-template-columns: 1fr; }
+    .notes { order: 2; border-right: none; border-top: 1px solid var(--line); }
+    .stage { order: 1; padding: 18px; }
+  }
 </style>
 </head>
 <body>
 <header>
   <div>
     <h1>SaaS ARR and Retention Analysis</h1>
-    <p class="by">Michael Mueller &middot; Optima Life Graduate Capstone, UW-Madison &middot; Python, SQL, Tableau</p>
+    <p>Michael Mueller &middot; Optima Life Graduate Capstone, UW-Madison &middot; Python, SQL, Tableau</p>
   </div>
   <nav aria-label="Project links">
     <a href="https://github.com/mmueller03/saas-arr-retention-dashboard">GitHub repository</a>
@@ -56,42 +59,29 @@
   </nav>
 </header>
 
-<section class="summary" aria-label="Project summary">
-  <div>
-    <p>Annual recurring revenue (ARR) for <b>8,259 subscription contracts</b> from 1,704 customers of a course case software company,
-    rebuilt from the raw contracts in Python, checked in SQL and against the course's published totals (<b>74 of 74 checks pass</b>),
-    and presented in two Tableau dashboards.</p>
-    <p>Synthetic course data from the GB895 capstone (M.S. Business Analytics, University of Wisconsin-Madison), two of five product families.</p>
-  </div>
-  <ul>
-    <li>ARR fell <b>82%</b>, from <b>$11.4M</b> (Jan 2022) to <b>$2.1M</b> (Jan 2024).</li>
-    <li>New-customer ARR fell from <b>$2.1M</b> in 2021 to <b>$12K</b> in 2022.</li>
-    <li>Customers who left in 2022 took <b>$6.46M</b> of an <b>$11.44M</b> starting base.</li>
-  </ul>
-</section>
-
-<main class="stage">
-  <div class="frame" id="frame"><img id="slide" alt=""></div>
-  <div class="bar">
-    <button id="prev" type="button" aria-label="Previous slide">&larr;</button>
-    <button id="next" type="button" aria-label="Next slide">&rarr;</button>
-    <span class="count"><span id="cur">1</span> / <span id="total"></span></span>
-    <select id="jump" aria-label="Go to slide"></select>
-    <button id="notesBtn" type="button" aria-pressed="false" aria-controls="notes">Show speaker notes</button>
-    <button id="full" type="button">Full screen</button>
-  </div>
-  <section class="notes" id="notes" hidden aria-live="polite">
+<div class="wrap">
+  <aside class="notes" aria-live="polite">
     <p class="kicker" id="kicker"></p>
     <h2 id="title"></h2>
-    <p class="script" id="script"></p>
-  </section>
-  <p class="hint">Arrow keys move between slides. N shows or hides the speaker notes. F goes full screen.</p>
-</main>
+    <div class="script" id="script"></div>
+  </aside>
 
-<section class="files" aria-label="Project files">
-  <h2>Project files</h2>
-  <ul><li><a href='https://github.com/mmueller03/saas-arr-retention-dashboard/raw/main/workbook/saas_arr_retention.twbx'>Tableau workbook (.twbx)</a>: Opens in Tableau Desktop or the free Tableau Public app</li><li><a href='https://github.com/mmueller03/saas-arr-retention-dashboard'>GitHub repository</a>: README, every script, data and report</li><li><a href='https://github.com/mmueller03/saas-arr-retention-dashboard/blob/main/docs/04_data_cleaning_log.md'>Data cleaning log</a>: 10 documented decisions</li><li><a href='https://github.com/mmueller03/saas-arr-retention-dashboard/blob/main/reports/validation_report.txt'>Validation report</a>: 74 of 74 checks</li><li><a href='https://github.com/mmueller03/saas-arr-retention-dashboard/tree/main/scripts'>Python and SQL scripts</a>: Profile, prep, SQL answer key, validation, Tableau builder</li><li><a href='https://github.com/mmueller03/saas-arr-retention-dashboard/raw/main/slides/saas_arr_retention_slides.pdf'>Slides (PDF)</a>: This deck</li><li><a href='https://github.com/mmueller03/model_deploy_test'>Churn prediction model (same capstone)</a>: ROC-AUC 0.912 model and Streamlit app</li></ul>
-</section>
+  <main class="stage">
+    <div class="frame" id="frame"><img id="slide" alt=""></div>
+    <div class="bar">
+      <button id="prev" type="button">&larr; Prev</button>
+      <button id="next" type="button">Next &rarr;</button>
+      <span class="count"><span id="cur">1</span> / <span id="total"></span></span>
+      <button id="full" type="button">Full screen</button>
+      <div class="dots" id="dots"></div>
+    </div>
+    <section class="files" id="files" hidden aria-label="Project files">
+      <h3>That's the end of the presentation. Project files:</h3>
+      <ul><li><a href='https://github.com/mmueller03/saas-arr-retention-dashboard/raw/main/workbook/saas_arr_retention.twbx'>Tableau workbook (.twbx)</a>: Opens in Tableau Desktop or the free Tableau Public app</li><li><a href='https://github.com/mmueller03/saas-arr-retention-dashboard'>GitHub repository</a>: README, every script, data and report</li><li><a href='https://github.com/mmueller03/saas-arr-retention-dashboard/blob/main/docs/04_data_cleaning_log.md'>Data cleaning log</a>: 10 documented decisions</li><li><a href='https://github.com/mmueller03/saas-arr-retention-dashboard/blob/main/reports/validation_report.txt'>Validation report</a>: 74 of 74 checks</li><li><a href='https://github.com/mmueller03/saas-arr-retention-dashboard/tree/main/scripts'>Python and SQL scripts</a>: Profile, prep, SQL answer key, validation, Tableau builder</li><li><a href='https://github.com/mmueller03/saas-arr-retention-dashboard/raw/main/slides/saas_arr_retention_slides.pdf'>Slides (PDF)</a>: This deck</li><li><a href='https://github.com/mmueller03/model_deploy_test'>Churn prediction model (same capstone)</a>: ROC-AUC 0.912 model and Streamlit app</li></ul>
+    </section>
+    <p class="hint">Arrow keys move between slides. F goes full screen.</p>
+  </main>
+</div>
 
 <script>
 const SLIDES = [{"n": 1, "kicker": "", "title": "SaaS ARR and Retention Analysis", "notes": "This project looks at annual recurring revenue, or ARR, for a subscription software business called Optima Life. It's the course case company from my graduate capstone at UW-Madison, and the data is synthetic course data.\n\nThe file has 8,259 contracts from 1,704 customers, for two of the company's five product families. I rebuilt ARR from the raw contracts in Python, checked it against SQL and the course's own published numbers, and built two Tableau dashboards to explain what happened.", "alt": "Title slide: SaaS ARR and Retention Analysis, Optima Life Graduate Capstone, UW-Madison, by Michael Mueller. 8,259 contracts, 1,704 customers. Python, SQL, data validation, Tableau."}, {"n": 2, "kicker": "Executive summary", "title": "ARR fell 82% in two years because new business stopped, and churn did the rest", "notes": "Three numbers tell the story.\n\nFirst, ARR fell from $11.4M on January 1, 2022 to $2.1M two years later, an 82% drop.\n\nSecond, the drop started with new business. New customers brought in $2.1M of ARR in 2021, and only about $12K in 2022. First-time customers went from 419 to just 1.\n\nThird, churn did the rest. Customers who left in 2022 took $6.46M, more than half of the starting base, and with no new customers coming in, nothing replaced it. So my main recommendation is to treat this as an acquisition problem first, and a retention problem second.", "alt": "Executive summary. ARR $11.4M on Jan 1, 2022 to $2.1M on Jan 1, 2024, down 82%. New-customer ARR $2.1M in 2021 to $12K in 2022. Customers who left in 2022 took $6.46M, 57% of the starting base."}, {"n": 3, "kicker": "Methodology", "title": "Data preparation, analysis and validation", "notes": "I started by profiling every contract before changing anything, and wrote down ten cleaning decisions, each with a reason.\n\nThen I rebuilt ARR from the raw contracts in Python. ARR for a contract is its bookings spread over a year. To check it, I rebuilt the same results a second way in SQL, using the course's own ARR column, and compared both with the course's published summary table. All 74 checks pass, and the totals match to the cent.\n\nFinally I built two Tableau dashboards and checked every number on them against the SQL results.", "alt": "Methodology: profiling, 10 cleaning decisions, ARR rebuilt in Python, validated in SQL and against the course table (74 of 74 checks pass), two Tableau dashboards."}, {"n": 4, "kicker": "ARR trend", "title": "ARR peaked at $12.6M in November 2021, then fell for two and a half years", "notes": "This is total ARR on the first of every month. It grew slowly through 2019, very quickly through 2020 and 2021, and peaked at $12.6M on November 1, 2021. From there it fell for two and a half years, to $2.1M in January 2024.\n\nA drop this steep can be a sign that the data export was cut off, so I checked that first. It wasn't: 505 contracts run past January 2024, and some run into 2026. The decline is real.", "alt": "Line chart of monthly ARR: grows to a peak of $12.6M on Nov 1, 2021, $11.4M on Jan 1, 2022, $2.1M on Jan 1, 2024."}, {"n": 5, "kicker": "ARR bridge", "title": "In 2022, ARR lost was 12 times ARR gained", "notes": "The ARR bridge splits each year's change into four parts. New is ARR from customers who weren't paying a year earlier. Expansion is existing customers paying more. Contraction is customers paying less, and churn is customers who left.\n\nThrough 2021, new and expansion ARR were larger than the losses, so ARR grew. In 2022 that flipped. New ARR almost disappeared, about $12K, while churn and contraction took $7.8M. 2023 looked the same, with no new-customer ARR at all.", "alt": "Stacked bar chart of the ARR bridge by year, 2018 to 2023: gains above zero, losses below. 2022 gains $0.65M against losses of $7.8M."}, {"n": 6, "kicker": "Acquisition", "title": "Contracts started fell 86% in one year, and first-time customers stopped", "notes": "This chart shows where the drop really began. Contracts started went from 3,578 in 2021 to 491 in 2022, and 138 in 2023.\n\nThe blue part is contracts from first-time customers. There were 657 new customers in 2020 and 419 in 2021. In 2022 there was 1, and in 2023 there were none.\n\nSo after 2021, the business was only renewing and selling to customers it already had. The data can't tell us why sales stopped, so that's the first question I'd take to the sales team.", "alt": "Stacked bars of contracts started per year, first-time against existing customers: 597, 1,088, 2,356, 3,578, 491, 138 for 2018 to 2023. First-time customers 657 in 2020, 419 in 2021, 1 in 2022, 0 in 2023."}, {"n": 7, "kicker": "Retention", "title": "Existing customers grew in 2020 and 2021, then kept only 37% of ARR in 2022", "notes": "Retention tells the same story from the other side.\n\nNet retention was above 100% in 2020 and 2021: 106.0% and 111.5%. That means customers who stayed spent more, enough to cover everyone who left. In 2022 net retention fell to 37.0%, and gross retention to 31.4%.\n\nGross retention was already low in 2020, at 30.8%, but new customers hid it. Once new business stopped, there was nothing left to hide the churn.", "alt": "Table of retention by year: gross 9.4%, 30.8%, 67.5%, 31.4%, 44.3% and net 21.6%, 106.0%, 111.5%, 37.0%, 49.4% for 2019 to 2023."}, {"n": 8, "kicker": "Products and regions", "title": "The fall hit every product family and every region", "notes": "I also checked whether one product or one region caused the decline. It didn't. Between January 2022 and January 2024, Elite Plus fell from $8.0M to $1.7M, and Classic from $3.4M to $438K.\n\nEvery region dropped by a similar amount, between 79% and 90%. When every group falls together like this, it points to something company-wide, like the sales team or pricing, rather than one weak product or market.", "alt": "Bar charts of ARR on Jan 1, 2022 and 2024 by product family and region; every group lost 79% to 90%."}, {"n": 9, "kicker": "Recommendations", "title": "Recommendations and how to measure them", "notes": "I'd recommend four things.\n\nFirst, find out why new sales stopped. The data shows that they stopped, not why, so the next step is the sales pipeline, any pricing changes, and the size of the sales team in 2021 and 2022.\n\nSecond, protect the customers who are left. In the same capstone I built a churn model that ranks customers by renewal risk, which is exactly the tool for deciding where account managers spend their time.\n\nThird, rebuild expansion. In 2020 and 2021, existing customers growing their spend covered all the churn.\n\nAnd fourth, track the ARR bridge every month, so a drop like this shows up in weeks instead of a year later.", "alt": "Recommendations table: find out why new sales stopped, protect the remaining base, grow existing accounts, watch the bridge monthly, each with a proposed action and success metric."}, {"n": 10, "kicker": "Appendix", "title": "Data validation and limitations", "notes": "For data validation, I built every result two separate ways, in Python and in SQL, and compared both with the course's published numbers. All 74 checks pass. I also changed one number by two cents on purpose to make sure the checker would catch it, and it did.\n\nThe main limits: this is synthetic course data covering two of five product families, and it has no sales pipeline or pricing data, so it shows what happened but not why.", "alt": "Appendix: data validation checks and limitations."}, {"n": 11, "kicker": "Tableau dashboard", "title": "Dashboard 1: ARR overview", "notes": "To finish, here's what the Tableau workbook looks like. It can't run inside this page, so these are screenshots, and the download link is on the last slide.\n\nThis is the first dashboard. At the top are the four headline numbers: ARR in January 2022 and 2024, new-customer ARR in 2022, and net retention in 2022. Below are the monthly ARR trend, the ARR bridge, and a table with every number in the bridge.\n\nThe retention rates and headline numbers are calculated inside Tableau from the bridge, and I checked every one against the SQL results.", "alt": "Screenshot of the ARR Overview Tableau dashboard: four headline numbers, monthly ARR line, ARR bridge bars and table."}, {"n": 12, "kicker": "Tableau dashboard", "title": "Dashboard 2: why ARR fell", "notes": "The second dashboard explains the drop. It shows contracts started by first-time and existing customers, gross and net retention, ARR by product family each month, and ARR by region every January.\n\nThe first-time customer split is a Tableau level-of-detail calculation: it finds each customer's first start date, and checks whether a contract started that day.", "alt": "Screenshot of the Why ARR Fell Tableau dashboard: contract starts by customer type, retention, product family and region."}, {"n": 13, "kicker": "Project files", "title": "Project files and links", "notes": "Everything behind this presentation is in the GitHub repository: the Tableau workbook, the Python and SQL scripts, the cleaning log, the validation report and the data. The Tableau workbook can't play inside this page, so download the .twbx file and open it in Tableau Desktop or the free Tableau Public app.\n\nThe churn prediction model from the same capstone is linked too.", "alt": "Links: Tableau workbook, GitHub repository, cleaning log, validation report, scripts, slides PDF, churn model repository."}];
@@ -99,10 +89,12 @@ let i = 0;
 const $ = (id) => document.getElementById(id);
 $('total').textContent = SLIDES.length;
 SLIDES.forEach((s, idx) => {
-  const o = document.createElement('option');
-  o.value = idx;
-  o.textContent = s.n + '. ' + s.title;
-  $('jump').appendChild(o);
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.textContent = s.n;
+  b.title = s.title;
+  b.addEventListener('click', () => show(idx));
+  $('dots').appendChild(b);
 });
 
 function show(next) {
@@ -110,21 +102,15 @@ function show(next) {
   const s = SLIDES[i];
   $('slide').src = 'slides/slide-' + String(s.n).padStart(2, '0') + '.png';
   $('slide').alt = 'Slide ' + s.n + '. ' + s.alt;
-  $('kicker').textContent = s.kicker;
+  $('kicker').textContent = s.kicker || 'Title';
   $('title').textContent = s.title;
   $('script').textContent = s.notes;
   $('cur').textContent = s.n;
-  $('jump').value = i;
   $('prev').disabled = i === 0;
   $('next').disabled = i === SLIDES.length - 1;
+  $('files').hidden = i !== SLIDES.length - 1;
+  [...$('dots').children].forEach((b, idx) => b.setAttribute('aria-current', idx === i ? 'true' : 'false'));
   history.replaceState(null, '', '#slide-' + s.n);
-}
-
-function toggleNotes() {
-  const open = $('notes').hidden;
-  $('notes').hidden = !open;
-  $('notesBtn').setAttribute('aria-pressed', String(open));
-  $('notesBtn').textContent = open ? 'Hide speaker notes' : 'Show speaker notes';
 }
 
 function fullScreen() {
@@ -134,15 +120,11 @@ function fullScreen() {
 
 $('prev').addEventListener('click', () => show(i - 1));
 $('next').addEventListener('click', () => show(i + 1));
-$('jump').addEventListener('change', (e) => show(Number(e.target.value)));
-$('notesBtn').addEventListener('click', toggleNotes);
 $('full').addEventListener('click', fullScreen);
 $('frame').addEventListener('click', () => { if (document.fullscreenElement) show(i + 1); });
 document.addEventListener('keydown', (e) => {
-  if (e.target.tagName === 'SELECT') return;
   if (e.key === 'ArrowLeft') { show(i - 1); }
   if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); show(i + 1); }
-  if (e.key === 'n' || e.key === 'N') { toggleNotes(); }
   if (e.key === 'f' || e.key === 'F') { fullScreen(); }
 });
 
